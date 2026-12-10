@@ -496,16 +496,18 @@ const styles = StyleSheet.create({
   },
   achievement: {
     fontSize: 9,
-    marginLeft: 10,
+    marginLeft: 6,
     marginTop: 2,
+    flex: 1,
+    lineHeight: 1.35,
   },
   bulletPoint: {
     width: 3,
     height: 3,
     borderRadius: 1.5,
     backgroundColor: "#333",
-    marginRight: 5,
-    marginTop: 3,
+    marginRight: 4,
+    marginTop: 5,
   },
   skillCategory: {
     fontSize: 12,
@@ -702,8 +704,8 @@ const CVPdfDocument = ({ data }) => {
         <View style={styles.section}>
           <Text style={styles.sectionTitle}>{t("cv.sections.experience")}</Text>
           <View style={styles.experienceContainer}>
-            {data.experience.slice(0, 2).map((exp, index) => (
-              <View key={`exp-${index}`} style={styles.experienceCard}>
+            {data.experience.map((exp, index) => (
+              <View key={`exp-${index}`} style={styles.experienceCard} wrap={false}>
                 <View style={styles.row}>
                   <Text style={styles.company}>{exp.company}</Text>
                   <Text style={styles.periodTag}>{exp.period}</Text>
@@ -719,7 +721,7 @@ const CVPdfDocument = ({ data }) => {
                 </View>
                 <Text style={[styles.description, { lineHeight: 1.5 }]}>{exp.description}</Text>
                 {exp.achievements.map((achievement, i) => (
-                  <View key={`exp-${index}-ach-${i}`} style={[styles.row, { alignItems: "center" }]}>
+                  <View key={`exp-${index}-ach-${i}`} style={[styles.row, { alignItems: "flex-start" }]}>
                     <View style={styles.bulletPoint} />
                     <Text style={styles.achievement}>{achievement}</Text>
                   </View>
@@ -736,49 +738,6 @@ const CVPdfDocument = ({ data }) => {
             ))}
           </View>
         </View>
-      </Page>
-
-      {/* Second Page - Continuing Experience and Other Sections */}
-      <Page size="A4" style={styles.page}>
-        {/* Continuing Experience Section */}
-        <View style={styles.section}>
-          <View style={styles.experienceContainer}>
-            {data.experience.slice(2).map((exp, index) => (
-              <View key={`exp-${index + 2}`} style={styles.experienceCard}>
-                <View style={styles.row}>
-                  <Text style={styles.company}>{exp.company}</Text>
-                  <Text style={styles.periodTag}>{exp.period}</Text>
-                </View>
-                <View style={styles.row}>
-                  <View style={{ flexDirection: "row", alignItems: "center", flex: 1 }}>
-                    <Text style={styles.position}>{exp.position}</Text>
-                    <View style={[styles.locationContainer, { marginLeft: 8 }]}>
-                      <LocationIconSmall />
-                      <Text style={styles.location}>{exp.location}</Text>
-                    </View>
-                  </View>
-                </View>
-                <Text style={[styles.description, { lineHeight: 1.5 }]}>{exp.description}</Text>
-                {exp.achievements.map((achievement, i) => (
-                  <View key={`exp-${index + 2}-ach-${i}`} style={[styles.row, { alignItems: "center" }]}>
-                    <View style={styles.bulletPoint} />
-                    <Text style={styles.achievement}>{achievement}</Text>
-                  </View>
-                ))}
-                {getCompanyWebsite(exp.company) && (
-                  <View style={{ alignItems: "center" }}>
-                    <Link src={getCompanyWebsite(exp.company)} style={styles.companyWebsiteButton}>
-                      {t("cv.actions.visit_website")}
-                    </Link>
-                    <Text style={styles.companyWebsiteUrl}>{getCompanyWebsite(exp.company)}</Text>
-                  </View>
-                )}
-              </View>
-            ))}
-          </View>
-        </View>
-
-
       </Page>
 
       {/* Third Page - Education Section */}

@@ -52,7 +52,7 @@ const cvData = {
                     "Cinematic 3D public frontend with scroll-driven crystal trophy, Rapier physics medals, live streaming and real-time SignalR chat",
                     "Free mobile QR ticketing system managing 1,200 seats across 3 sessions with live occupancy and automatic waitlists",
                     "Live gamification engine with GRS Fantasy 5-athlete squads and La Porra prediction markets (1.9M virtual coins)",
-                    "Mission-critical operations backoffice with KPI telemetry, ⌘K search, camera QR door check-in, conflict-aware versioned schedules and 24-month audit log"
+                    "Mission-critical operations backoffice with KPI telemetry, Cmd+K search, camera QR door check-in, conflict-aware versioned schedules and 24-month audit log"
                 ]
             },
             {
@@ -188,7 +188,7 @@ const cvData = {
         projects: [
             {
                 title: "GRSCUP (Frontend & Backoffice)",
-                description: "End-to-end powerlifting championship platform uniting grscup.com (3D scroll choreography, Rapier physics medals, live broadcast + SignalR chat, free QR passes, .ics schedules, GRS Fantasy & La Porra) and backoffice.grscup.com (executive KPIs, ⌘K search, door QR scanner, conflict-aware versioned schedules, broadcast studio, audited market settlement and 24-month audit trail).",
+                description: "End-to-end powerlifting championship platform uniting grscup.com (3D scroll choreography, Rapier physics medals, live broadcast + SignalR chat, free QR passes, .ics schedules, GRS Fantasy & La Porra) and backoffice.grscup.com (executive KPIs, Cmd+K search, door QR scanner, conflict-aware versioned schedules, broadcast studio, audited market settlement and 24-month audit trail).",
                 technologies: ["React 18", "Preact", "TypeScript", "Three.js", "ASP.NET Core 8", "SignalR", "MySQL", "Tailwind CSS", "Stripe", "OpenLifter"],
                 link: "https://grscup.com",
                 thumbnail: GrscupThumb
@@ -311,7 +311,7 @@ const cvData = {
                     "Frontend público cinematográfico 3D con trofeo scroll-driven, medallas físicas Rapier, retransmisión en directo y chat SignalR",
                     "Sistema de entradas gratuitas con QR móvil para 1.200 plazas en 3 sesiones, aforo en vivo y lista de espera automática",
                     "Motor gamificado con GRS Fantasy (alineaciones de 5 atletas) y La Porra en directo (1,9 M de monedas virtuales)",
-                    "Backoffice operativo con KPIs en vivo, búsqueda ⌘K, lector QR en puerta, horarios versionados con detección de conflictos y auditoría de 24 meses"
+                    "Backoffice operativo con KPIs en vivo, búsqueda Cmd+K, lector QR en puerta, horarios versionados con detección de conflictos y auditoría de 24 meses"
                 ]
             },
             {
@@ -447,7 +447,7 @@ const cvData = {
         projects: [
             {
                 title: "GRSCUP (Frontend y Backoffice)",
-                description: "Plataforma integral para el campeonato de powerlifting GRS Cup que une grscup.com (coreografía 3D, medallas físicas Rapier, directo con chat SignalR, entradas QR, horarios .ics, GRS Fantasy y La Porra) y backoffice.grscup.com (dashboard ejecutivo, búsqueda ⌘K, escáner QR de puerta, horarios versionados con detección de conflictos, estudio de retransmisión y auditoría de 24 meses).",
+                description: "Plataforma integral para el campeonato de powerlifting GRS Cup que une grscup.com (coreografía 3D, medallas físicas Rapier, directo con chat SignalR, entradas QR, horarios .ics, GRS Fantasy y La Porra) y backoffice.grscup.com (dashboard ejecutivo, búsqueda Cmd+K, escáner QR de puerta, horarios versionados con detección de conflictos, estudio de retransmisión y auditoría de 24 meses).",
                 technologies: ["React 18", "Preact", "TypeScript", "Three.js", "ASP.NET Core 8", "SignalR", "MySQL", "Tailwind CSS", "Stripe", "OpenLifter"],
                 link: "https://grscup.com",
                 thumbnail: GrscupThumb
@@ -570,7 +570,7 @@ const cvData = {
                     "Filmisches 3D-Frontend mit scroll-gesteuerter Kristalltrophäe, Rapier-Physikmedaillen, Livestream und SignalR-Echtzeit-Chat",
                     "Kostenloses mobiles QR-Ticketsystem für 1.200 Plätze in 3 Sessions mit Live-Auslastung und automatischer Warteliste",
                     "Live-Gamification-Engine mit GRS-Fantasy-Teams (5 Athleten) und La-Porra-Märkten (1,9 Mio. virtuelle Münzen)",
-                    "Operatives Backoffice mit Live-KPIs, ⌘K-Suche, QR-Einlassscanner, versionierten Zeitplänen mit Konflikterkennung und 24-Monats-Audit"
+                    "Operatives Backoffice mit Live-KPIs, Cmd+K-Suche, QR-Einlassscanner, versionierten Zeitplänen mit Konflikterkennung und 24-Monats-Audit"
                 ]
             },
             {
@@ -706,7 +706,7 @@ const cvData = {
         projects: [
             {
                 title: "GRSCUP (Frontend & Backoffice)",
-                description: "Ganzheitliche Powerlifting-Meisterschaftsplattform aus grscup.com (3D-Scroll-Choreografie, Rapier-Physikmedaillen, Livestream mit SignalR-Chat, kostenlose QR-Tickets, .ics-Zeitpläne, GRS Fantasy & La Porra) und backoffice.grscup.com (Executive-KPIs, ⌘K-Suche, QR-Einlassscanner, Konfliktprüfung bei Zeitplänen, Broadcast-Studio, auditierte Spielabrechnung und 24-Monats-Audit).",
+                description: "Ganzheitliche Powerlifting-Meisterschaftsplattform aus grscup.com (3D-Scroll-Choreografie, Rapier-Physikmedaillen, Livestream mit SignalR-Chat, kostenlose QR-Tickets, .ics-Zeitpläne, GRS Fantasy & La Porra) und backoffice.grscup.com (Executive-KPIs, Cmd+K-Suche, QR-Einlassscanner, Konfliktprüfung bei Zeitplänen, Broadcast-Studio, auditierte Spielabrechnung und 24-Monats-Audit).",
                 technologies: ["React 18", "Preact", "TypeScript", "Three.js", "ASP.NET Core 8", "SignalR", "MySQL", "Tailwind CSS", "Stripe", "OpenLifter"],
                 link: "https://grscup.com",
                 thumbnail: GrscupThumb

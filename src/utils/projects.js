@@ -1463,8 +1463,8 @@ const grscupFeatures = [
         image: { src: GrscupFeFantasy }
     },
     {
-        title: "Backoffice ejecutivo con KPIs y búsqueda global ⌘K",
-        description: "backoffice.grscup.com centraliza las métricas de la competición en tiempo real: entradas reservadas, asistentes, atletas confirmados (123/150), gráfica de reservas por día, aforo por sesión, checklist de puesta en marcha, búsqueda instantánea ⌘K y exportación de informes.",
+        title: "Backoffice ejecutivo con KPIs y búsqueda global Cmd+K",
+        description: "backoffice.grscup.com centraliza las métricas de la competición en tiempo real: entradas reservadas, asistentes, atletas confirmados (123/150), gráfica de reservas por día, aforo por sesión, checklist de puesta en marcha, búsqueda instantánea Cmd+K y exportación de informes.",
         image: { src: GrscupBoDashboard }
     },
     {
@@ -2324,7 +2324,7 @@ const data = [
             standard: GrscupCover4x3,
             portrait: GrscupCover3x4
         },
-        description: "Plataforma integral para el campeonato de powerlifting GRS Cup (AEP-2 y AEP-3), formada por el frontend público grscup.com y el centro de operaciones backoffice.grscup.com sobre un backend compartido ASP.NET Core 8 + SignalR + MySQL. El frontend ofrece una experiencia cinemática 3D con trofeo scroll-driven y medallas con física Rapier, retransmisión en directo con chat en tiempo real, entradas gratuitas con código QR y control de aforo, directorio de atletas, horarios descargables (.ics), rifa solidaria y juegos interactivos (La Porra y GRS Fantasy). El backoffice gobierna todo el ciclo del evento: dashboard ejecutivo con telemetría y búsqueda ⌘K, escáner QR de puerta y pesaje, gestor de atletas, editor de horarios con detección de conflictos y publicación versionada, estudio de retransmisión, gobernanza auditada de mercados, formularios dinámicos, RBAC multi-competición y auditoría de 24 meses.",
+        description: "Plataforma integral para el campeonato de powerlifting GRS Cup (AEP-2 y AEP-3), formada por el frontend público grscup.com y el centro de operaciones backoffice.grscup.com sobre un backend compartido ASP.NET Core 8 + SignalR + MySQL. El frontend ofrece una experiencia cinemática 3D con trofeo scroll-driven y medallas con física Rapier, retransmisión en directo con chat en tiempo real, entradas gratuitas con código QR y control de aforo, directorio de atletas, horarios descargables (.ics), rifa solidaria y juegos interactivos (La Porra y GRS Fantasy). El backoffice gobierna todo el ciclo del evento: dashboard ejecutivo con telemetría y búsqueda Cmd+K, escáner QR de puerta y pesaje, gestor de atletas, editor de horarios con detección de conflictos y publicación versionada, estudio de retransmisión, gobernanza auditada de mercados, formularios dinámicos, RBAC multi-competición y auditoría de 24 meses.",
         type: "Plataforma de Competición · Frontend & Backoffice",
         tech: ["React 18", "Preact", "TypeScript", "Vite", "Tailwind CSS", "Three.js", "@react-three/fiber", "@react-three/rapier", "ASP.NET Core 8", "C#", "SignalR", "MySQL", "Jotai", "Stripe", "OpenLifter", "BunnyCDN", "Nginx", "VPS", "Responsive Design"],
         github: "https://github.com/jaivial/grweb",

@@ -512,7 +512,7 @@
       }
     },
     "grscup": {
-      "description": "Ganzheitliche Plattform für die Powerlifting-Meisterschaft GRS Cup (AEP-2 und AEP-3), bestehend aus dem öffentlichen Frontend grscup.com und der Betriebszentrale backoffice.grscup.com auf einem gemeinsamen Backend aus ASP.NET Core 8, SignalR und MySQL. Das Frontend bietet ein filmisches 3D-Erlebnis mit scroll-gesteuerter Kristalltrophäe und Rapier-Physikmedaillen, Livestream mit Echtzeit-Chat, kostenlosen QR-Tickets samt Kapazitätsanzeige, Athletenverzeichnis, .ics-Zeitplänen, Wohltätigkeitstombola sowie interaktiven Spielen (La Porra und GRS Fantasy). Das Backoffice steuert den gesamten Event-Lebenszyklus: Executive-Dashboard mit Telemetrie und ⌘K-Suche, QR-Einlass- und Wiegescanner, Athletenverwaltung, Konfliktprüfung und versionierte Zeitplan-Veröffentlichung, Broadcast-Studio, auditierte Spielabrechnung, dynamische Formulare, Multi-Wettkampf-RBAC und 24-Monats-Audit-Log.",
+      "description": "Ganzheitliche Plattform für die Powerlifting-Meisterschaft GRS Cup (AEP-2 und AEP-3), bestehend aus dem öffentlichen Frontend grscup.com und der Betriebszentrale backoffice.grscup.com auf einem gemeinsamen Backend aus ASP.NET Core 8, SignalR und MySQL. Das Frontend bietet ein filmisches 3D-Erlebnis mit scroll-gesteuerter Kristalltrophäe und Rapier-Physikmedaillen, Livestream mit Echtzeit-Chat, kostenlosen QR-Tickets samt Kapazitätsanzeige, Athletenverzeichnis, .ics-Zeitplänen, Wohltätigkeitstombola sowie interaktiven Spielen (La Porra und GRS Fantasy). Das Backoffice steuert den gesamten Event-Lebenszyklus: Executive-Dashboard mit Telemetrie und Cmd+K-Suche, QR-Einlass- und Wiegescanner, Athletenverwaltung, Konfliktprüfung und versionierte Zeitplan-Veröffentlichung, Broadcast-Studio, auditierte Spielabrechnung, dynamische Formulare, Multi-Wettkampf-RBAC und 24-Monats-Audit-Log.",
       "type": "Wettkampf-Plattform · Frontend & Backoffice",
       "features": {
         "0": {
@@ -536,8 +536,8 @@
           "description": "Gamification ohne echtes Geld: Fans stellen in privaten GRS-Fantasy-Räumen 5er-Teams mit Transfermarkt und Rangliste zusammen und setzen in La Porra virtuelle Münzen auf Gewichtsklassensieger, besten IPF-GL-Wert und Bestleistungen."
         },
         "5": {
-          "title": "Executive-Backoffice mit Live-KPIs & globaler ⌘K-Suche",
-          "description": "backoffice.grscup.com bündelt alle Live-Kennzahlen: reservierte Tickets, Besucherzahl, bestätigte Athleten (123/150), Tagesdiagramme, Auslastung pro Session, Start-Checkliste, sofortige ⌘K-Suche und Berichtsexport mit einem Klick."
+          "title": "Executive-Backoffice mit Live-KPIs & globaler Cmd+K-Suche",
+          "description": "backoffice.grscup.com bündelt alle Live-Kennzahlen: reservierte Tickets, Besucherzahl, bestätigte Athleten (123/150), Tagesdiagramme, Auslastung pro Session, Start-Checkliste, sofortige Cmd+K-Suche und Berichtsexport mit einem Klick."
         },
         "6": {
           "title": "QR-Einlasskontrolle & Live-Störungsmonitor",

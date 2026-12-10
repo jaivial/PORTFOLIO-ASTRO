@@ -512,7 +512,7 @@
       }
     },
     "grscup": {
-      "description": "End-to-end platform for the GRS Cup powerlifting championship (AEP-2 & AEP-3), uniting the public frontend at grscup.com and the operations command center at backoffice.grscup.com over a shared ASP.NET Core 8 + SignalR + MySQL backend. The frontend delivers a cinematic 3D experience with a scroll-driven crimson crystal trophy and Rapier physics medals, live streaming with real-time chat, free QR ticketing with live session capacity, an athlete directory, downloadable .ics schedules, a charity raffle and live fan games (La Porra & GRS Fantasy). The backoffice runs the entire competition lifecycle: executive KPI dashboard with ⌘K global search, door & weigh-in QR scanner, athlete management, conflict-aware versioned schedule publishing, live broadcast studio, audited prediction market settlement, dynamic forms, multi-competition RBAC and a 24-month immutable audit log.",
+      "description": "End-to-end platform for the GRS Cup powerlifting championship (AEP-2 & AEP-3), uniting the public frontend at grscup.com and the operations command center at backoffice.grscup.com over a shared ASP.NET Core 8 + SignalR + MySQL backend. The frontend delivers a cinematic 3D experience with a scroll-driven crimson crystal trophy and Rapier physics medals, live streaming with real-time chat, free QR ticketing with live session capacity, an athlete directory, downloadable .ics schedules, a charity raffle and live fan games (La Porra & GRS Fantasy). The backoffice runs the entire competition lifecycle: executive KPI dashboard with Cmd+K global search, door & weigh-in QR scanner, athlete management, conflict-aware versioned schedule publishing, live broadcast studio, audited prediction market settlement, dynamic forms, multi-competition RBAC and a 24-month immutable audit log.",
       "type": "Championship Platform · Frontend & Backoffice",
       "features": {
         "0": {
@@ -536,8 +536,8 @@
           "description": "Zero-real-money gamification engine: fans draft 5-lifter squads in private GRS Fantasy rooms with live market transfers and leaderboards, and wager virtual coins in La Porra on category winners, best IPF GL and top lifts."
         },
         "5": {
-          "title": "Executive backoffice with live KPIs & ⌘K global search",
-          "description": "backoffice.grscup.com centralizes real-time competition telemetry: reserved tickets, headcount, confirmed athletes (123/150), daily reservation charts, per-session occupancy, launch readiness checklist, instant ⌘K search and one-click report exports."
+          "title": "Executive backoffice with live KPIs & Cmd+K global search",
+          "description": "backoffice.grscup.com centralizes real-time competition telemetry: reserved tickets, headcount, confirmed athletes (123/150), daily reservation charts, per-session occupancy, launch readiness checklist, instant Cmd+K search and one-click report exports."
         },
         "6": {
           "title": "Door QR check-in scanner & live incident monitor",
