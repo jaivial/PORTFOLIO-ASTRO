@@ -139,9 +139,9 @@ export function useTranslations() {
 }
 
 // Non-hook version for use outside React components
-export function getTranslationFunction() {
+export function getTranslationFunction(langOverride = null) {
   return function(key, replacements = {}) {
-    const currentLang = getCurrentLanguage();
+    const currentLang = langOverride || getCurrentLanguage();
     const langTranslations = translations[currentLang] || translations.es;
     
     // Navigate through nested keys (e.g., "navigation.inicio")

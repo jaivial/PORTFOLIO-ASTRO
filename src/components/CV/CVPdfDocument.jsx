@@ -252,6 +252,7 @@ const getTechIcon = (techName) => {
 // Function to get company website URL
 const getCompanyWebsite = (companyName) => {
   const companyUrls = {
+    "grscup": "https://grscup.com",
     "hero budget app": "https://herobudgetapp.jaimedigitalstudio.com",
     "tour to valencia": "https://www.tourtovalencia.com/",
     "centro neuro expresion": "https://centroneuroexpresion.com/",
@@ -653,7 +654,7 @@ const styles = StyleSheet.create({
 
 // CV PDF Document Component
 const CVPdfDocument = ({ data }) => {
-  const t = getTranslationFunction();
+  const t = getTranslationFunction(data.language);
 
   return (
     <Document title={`${data.personal.name} - ${data.personal.title} - CV`} author={data.personal.name} subject="Curriculum Vitae" keywords="cv, resume, curriculum, portfolio" producer="Jaime Digital Studio CV Generator" creator="Jaime Digital Studio">
@@ -882,18 +883,25 @@ const CVPdfDocument = ({ data }) => {
           <Text style={styles.sectionTitle}>{t("cv.sections.projects")}</Text>
           {(data.projects ?? []).map((p, i) => {
             const link = [p.url, p.github].find((u) => typeof u === "string" && u.startsWith("http"));
+            const typeKey = p.slug ? `projects.${p.slug}.type` : null;
+            const descKey = p.slug ? `projects.${p.slug}.description` : null;
+            const translatedType = typeKey ? t(typeKey) : null;
+            const translatedDesc = descKey ? t(descKey) : null;
+            const projectType = translatedType && translatedType !== typeKey ? translatedType : p.type;
+            const projectDesc = translatedDesc && translatedDesc !== descKey ? translatedDesc : p.description;
             return (
               <View key={`proj-${i}`} style={styles.projectItem}>
                 <Text style={styles.projectTitle}>{p.name}</Text>
-                {p.type ? <Text style={styles.projectType}>{p.type}</Text> : null}
+                {projectType ? <Text style={styles.projectType}>{projectType}</Text> : null}
                 <Text style={styles.projectSlug}>slug: {p.slug}</Text>
-                <Text style={styles.projectDescription}>{p.description}</Text>
+                <Text style={styles.projectDescription}>{projectDesc}</Text>
                 <View style={styles.techRow}>
                   {(p.tech ?? []).map((tech, j) => (
                     <Text key={`proj-${i}-tech-${j}`} style={styles.projectTech}>{tech}</Text>
                   ))}
                 </View>
                 {link && <Text style={styles.projectLink}>{link}</Text>}
+                {p.backofficeUrl && <Text style={styles.projectLink}>{p.backofficeUrl}</Text>}
               </View>
             );
           })}

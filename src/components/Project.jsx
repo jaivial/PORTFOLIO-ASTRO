@@ -55,15 +55,27 @@ function Project() {
                   className="relative mx-auto overflow-hidden rounded-xl bg-transparent border border-1 border-primary border-opacity-25 shadow-xl group transition-all duration-300 hover:shadow-2xl hover:scale-[1.02] w-full"
                 >
                   <div className="bg-transparent relative overflow-hidden h-80 xl:h-[500px] w-full">
-                    <img
-                      src={item.image.src}
-                      className={`w-full h-full bg-cover rounded-t-xl transition-transform duration-500 group-hover:scale-105 ${
-                        item.slug === "hero-budget"
-                          ? "object-scale-down object-center"
-                          : "object-cover object-top"
-                      }`}
-                      alt={`${t('projects.view_details')} ${item.name}`}
-                     loading="lazy" decoding="async" />
+                    <picture className="block w-full h-full">
+                      {item.covers && (
+                        <>
+                          <source media="(max-width: 479px)" srcSet={item.covers.square} />
+                          <source media="(max-width: 639px)" srcSet={item.covers.wide} />
+                          <source media="(max-width: 1279px)" srcSet={item.covers.square} />
+                          <source media="(min-width: 1280px)" srcSet={item.covers.portrait} />
+                        </>
+                      )}
+                      <img
+                        src={item.image.src}
+                        className={`w-full h-full bg-cover rounded-t-xl transition-transform duration-500 group-hover:scale-105 ${
+                          item.slug === "hero-budget"
+                            ? "object-scale-down object-center"
+                            : item.covers
+                              ? "object-cover object-center"
+                              : "object-cover object-top"
+                        }`}
+                        alt={`${t('projects.view_details')} ${item.name}`}
+                       loading="lazy" decoding="async" />
+                    </picture>
                     <div className="absolute inset-0 bg-gradient-to-b from-transparent to-black/70 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end">
                       <div className="p-4 text-white transform translate-y-4 group-hover:translate-y-0 transition-transform duration-300">
                         <p className="font-medium text-sm mb-2">

@@ -1408,6 +1408,87 @@ const cuFeatures = [
     }
 ];
 
+// ===== GRSCUP (Frontend + Backoffice — todos los assets en BunnyCDN) =====
+const GrscupCover16x9 = `${__CDN_URL__}/images/grscup/cover-16x9.webp`;
+const GrscupCover4x3 = `${__CDN_URL__}/images/grscup/cover-4x3.webp`;
+const GrscupCover1x1 = `${__CDN_URL__}/images/grscup/cover-1x1.webp`;
+const GrscupCover3x4 = `${__CDN_URL__}/images/grscup/cover-3x4.webp`;
+const GrscupFeTrophy = `${__CDN_URL__}/images/grscup/fe-01b-home-scroll.webp`;
+const GrscupFeCampeonato = `${__CDN_URL__}/images/grscup/fe-01d-campeonato.webp`;
+const GrscupFePremios = `${__CDN_URL__}/images/grscup/fe-01e-premios.webp`;
+const GrscupFeDirecto = `${__CDN_URL__}/images/grscup/fe-02-directo.webp`;
+const GrscupFeEntradas = `${__CDN_URL__}/images/grscup/fe-03-entradas.webp`;
+const GrscupFeHorarios = `${__CDN_URL__}/images/grscup/fe-04-horarios.webp`;
+const GrscupFeAtletas = `${__CDN_URL__}/images/grscup/fe-05-atletas.webp`;
+const GrscupFePorra = `${__CDN_URL__}/images/grscup/fe-06-porra.webp`;
+const GrscupFeFantasy = `${__CDN_URL__}/images/grscup/fe-07-fantasy.webp`;
+const GrscupFeSorteo = `${__CDN_URL__}/images/grscup/fe-08-sorteo.webp`;
+const GrscupFeResultados = `${__CDN_URL__}/images/grscup/fe-09-resultados.webp`;
+const GrscupFeEdicion2025 = `${__CDN_URL__}/images/grscup/fe-10-edicion-2025.webp`;
+const GrscupBoDashboard = `${__CDN_URL__}/images/grscup/bo-01-dashboard.webp`;
+const GrscupBoCheckin = `${__CDN_URL__}/images/grscup/bo-02-checkin.webp`;
+const GrscupBoAtletas = `${__CDN_URL__}/images/grscup/bo-03-atletas.webp`;
+const GrscupBoHorarios = `${__CDN_URL__}/images/grscup/bo-04-horarios.webp`;
+const GrscupBoRetransmision = `${__CDN_URL__}/images/grscup/bo-06-retransmision.webp`;
+const GrscupBoEntradas = `${__CDN_URL__}/images/grscup/bo-07-entradas.webp`;
+const GrscupBoJuegos = `${__CDN_URL__}/images/grscup/bo-08-juegos.webp`;
+const GrscupBoSorteo = `${__CDN_URL__}/images/grscup/bo-09-sorteo.webp`;
+const GrscupBoFormularios = `${__CDN_URL__}/images/grscup/bo-10-formularios.webp`;
+const GrscupBoAuditoria = `${__CDN_URL__}/images/grscup/bo-12-auditoria.webp`;
+
+const grscupFeatures = [
+    {
+        title: "Frontend cinematográfico 3D y medallas físicas interactivas",
+        description: "grscup.com abre con una coreografía scroll-driven del trofeo de cristal carmesí y presenta los premios de sentadilla, press de banca y peso muerto con medallas 3D colgantes simuladas con física real (Three.js + @react-three/rapier), humo, relámpagos y soporte bilingüe ES/EN.",
+        image: { src: GrscupFePremios }
+    },
+    {
+        title: "Retransmisión en directo con chat SignalR en tiempo real",
+        description: "La página /en-directo integra la emisión de YouTube/Twitch sin cookies, cuenta atrás sincronizada al próximo bloque de competición, chat moderado en tiempo real sobre SignalR, pestaña de donantes y acceso directo a los mercados de la Porra.",
+        image: { src: GrscupFeDirecto }
+    },
+    {
+        title: "Entradas gratuitas con pase QR móvil y aforo por sesión",
+        description: "Los asistentes reservan entrada gratuita para cada jornada (hasta 400 plazas por sesión, 1.200 en total) y reciben al instante un pase digital con código QR listo para escanear en puerta, con barra de ocupación en vivo y lista de espera automática.",
+        image: { src: GrscupFeEntradas }
+    },
+    {
+        title: "Horarios de competición, directorio de atletas y calendario .ICS",
+        description: "Consulta por día, categoría de peso o atleta los grupos AEP-2 y AEP-3, filtra el directorio de más de 110 atletas confirmados con perfiles públicos y descarga el archivo .ics con recordatorios automáticos 30 minutos antes de cada sesión.",
+        image: { src: GrscupFeHorarios }
+    },
+    {
+        title: "GRS Fantasy y La Porra en directo",
+        description: "Motor gamificado sin dinero real: los fans crean alineaciones de 5 atletas en salas privadas de GRS Fantasy (con mercado y clasificación en vivo) y apuestan monedas virtuales en La Porra por ganador de categoría, mejor IPF GL y récords por movimiento.",
+        image: { src: GrscupFeFantasy }
+    },
+    {
+        title: "Backoffice ejecutivo con KPIs y búsqueda global ⌘K",
+        description: "backoffice.grscup.com centraliza las métricas de la competición en tiempo real: entradas reservadas, asistentes, atletas confirmados (123/150), gráfica de reservas por día, aforo por sesión, checklist de puesta en marcha, búsqueda instantánea ⌘K y exportación de informes.",
+        image: { src: GrscupBoDashboard }
+    },
+    {
+        title: "Check-in de puerta con lector QR y monitor de incidencias",
+        description: "Control operativo para acceso del público y pesaje de atletas mediante escáner QR con cámara, métricas de personas dentro, escaneos por minuto, alertas de duplicados o códigos inválidos y trazabilidad de cada puesto de control.",
+        image: { src: GrscupBoCheckin }
+    },
+    {
+        title: "Editor de horarios con detección de conflictos y publicación versionada",
+        description: "Construye sesiones, asigna atletas y categorías, detecta solapamientos o mezclas de categorías automáticamente antes de publicar y gestiona versiones (v7 → v8) notificando solo a los atletas cuyo horario cambia.",
+        image: { src: GrscupBoHorarios }
+    },
+    {
+        title: "Estudio de retransmisión, gobernanza de juegos y rifa solidaria",
+        description: "Controla la señal de YouTube/Twitch en fases pre/directo/repetición con vista previa en vivo, gobierna los mercados de Porra y Fantasy (1,9 M de monedas con cierre automático en el segundo intento y liquidación auditada) y ordena los premios de la rifa solidaria.",
+        image: { src: GrscupBoJuegos }
+    },
+    {
+        title: "Gestión de aforo, formularios dinámicos y auditoría de 24 meses",
+        description: "Administra cupos y listas de espera por jornada con exportación CSV, crea formularios para speakers o voluntarios con enlaces por email/WhatsApp, gestiona roles RBAC multi-competición y audita cada evento del sistema con retención de 24 meses.",
+        image: { src: GrscupBoAuditoria }
+    }
+];
+
 const goaltrackFeatures = [
     {
         title: "Un cuadrado por día",
@@ -2230,6 +2311,55 @@ const data = [
         videos: [
             { url: "/videos/goaltrack/goaltrack-promo-16x9.mp4" },
             { url: "/videos/goaltrack/goaltrack-promo-4x5.mp4" }
+        ]
+    },
+    {
+        id: 96,
+        name: "GRSCUP",
+        slug: "grscup",
+        image: { src: GrscupCover4x3 },
+        covers: {
+            square: GrscupCover1x1,
+            wide: GrscupCover16x9,
+            standard: GrscupCover4x3,
+            portrait: GrscupCover3x4
+        },
+        description: "Plataforma integral para el campeonato de powerlifting GRS Cup (AEP-2 y AEP-3), formada por el frontend público grscup.com y el centro de operaciones backoffice.grscup.com sobre un backend compartido ASP.NET Core 8 + SignalR + MySQL. El frontend ofrece una experiencia cinemática 3D con trofeo scroll-driven y medallas con física Rapier, retransmisión en directo con chat en tiempo real, entradas gratuitas con código QR y control de aforo, directorio de atletas, horarios descargables (.ics), rifa solidaria y juegos interactivos (La Porra y GRS Fantasy). El backoffice gobierna todo el ciclo del evento: dashboard ejecutivo con telemetría y búsqueda ⌘K, escáner QR de puerta y pesaje, gestor de atletas, editor de horarios con detección de conflictos y publicación versionada, estudio de retransmisión, gobernanza auditada de mercados, formularios dinámicos, RBAC multi-competición y auditoría de 24 meses.",
+        type: "Plataforma de Competición · Frontend & Backoffice",
+        tech: ["React 18", "Preact", "TypeScript", "Vite", "Tailwind CSS", "Three.js", "@react-three/fiber", "@react-three/rapier", "ASP.NET Core 8", "C#", "SignalR", "MySQL", "Jotai", "Stripe", "OpenLifter", "BunnyCDN", "Nginx", "VPS", "Responsive Design"],
+        github: "https://github.com/jaivial/grweb",
+        url: "https://grscup.com",
+        backofficeUrl: "https://backoffice.grscup.com",
+        features: grscupFeatures,
+        date: "2026-12-10",
+        images: [
+            { url: GrscupCover16x9, alt: "GRSCUP Frontend y Backoffice — vista hero 3D 16:9" },
+            { url: GrscupFeTrophy, alt: "Intro cinematográfica 3D del trofeo carmesí en grscup.com" },
+            { url: GrscupFeCampeonato, alt: "Sección del campeonato AEP-2 y AEP-3 con cuenta atrás y patrocinadores" },
+            { url: GrscupFePremios, alt: "Premios por movimiento con medallas 3D físicas (sentadilla, press de banca y peso muerto)" },
+            { url: GrscupFeDirecto, alt: "Página En Directo con cuenta atrás, reproductor de retransmisión y chat SignalR" },
+            { url: GrscupFeEntradas, alt: "Reserva de entradas gratuitas con pase QR móvil y aforo por sesión" },
+            { url: GrscupFeHorarios, alt: "Horarios interactivos de competición con búsqueda y exportación .ics" },
+            { url: GrscupFeAtletas, alt: "Directorio de más de 110 atletas confirmados con filtros por categoría y club" },
+            { url: GrscupFePorra, alt: "La Porra de GRS: predicciones en directo por categoría y movimiento" },
+            { url: GrscupFeFantasy, alt: "GRS Fantasy: alineación de 5 atletas, mercado y clasificación por salas" },
+            { url: GrscupFeSorteo, alt: "Rifa solidaria presencial GRS Cup con lotes de premios" },
+            { url: GrscupFeResultados, alt: "Histórico de resultados y ediciones de la GRS Cup" },
+            { url: GrscupFeEdicion2025, alt: "Archivo de la edición 2025 con cartel oficial, resultados y galería" },
+            { url: GrscupBoDashboard, alt: "Backoffice: dashboard ejecutivo con KPIs, reservas por día y aforo por sesión" },
+            { url: GrscupBoCheckin, alt: "Backoffice: check-in de puerta con escáner QR, ritmo de acceso e incidencias" },
+            { url: GrscupBoAtletas, alt: "Backoffice: gestión de 123 atletas confirmados, estado AEP y perfiles" },
+            { url: GrscupBoHorarios, alt: "Backoffice: editor de horarios con alertas de conflictos y publicación versionada" },
+            { url: GrscupBoRetransmision, alt: "Backoffice: estudio de retransmisión YouTube/Twitch con vista previa en directo" },
+            { url: GrscupBoEntradas, alt: "Backoffice: gestión de entradas, aforo de 1.200 plazas y listas de espera" },
+            { url: GrscupBoJuegos, alt: "Backoffice: panel de gobernanza de Porra y Fantasy con liquidación auditada" },
+            { url: GrscupBoSorteo, alt: "Backoffice: configuración y ordenación drag-and-drop de premios de la rifa" },
+            { url: GrscupBoFormularios, alt: "Backoffice: constructor de formularios para atletas y seguimiento de respuestas" },
+            { url: GrscupBoAuditoria, alt: "Backoffice: registro de auditoría inmutable con retención de 24 meses" }
+        ],
+        videos: [
+            { url: `${__CDN_URL__}/videos/grscup/grscup-promo-epic.mp4`, title: "GRSCUP — Epic Launch Trailer (Frontend & Backoffice)" },
+            { url: `${__CDN_URL__}/videos/grscup/grscup-backoffice-showcase.mp4`, title: "GRSCUP — Backoffice & Live Operations Showcase" }
         ]
     }
 ]
