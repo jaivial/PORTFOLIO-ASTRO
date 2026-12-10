@@ -101,6 +101,20 @@ function ProjectHeader({ project }) {
                     {t('projects.live_demo')}
                   </a>
                 )}
+
+                {project.backofficeUrl && (
+                  <a 
+                    className="flex items-center justify-center gap-2 rounded-md font-medium px-4 py-3 bg-primary bg-opacity-10 text-primary hover:bg-opacity-20 transition-all duration-200 text-sm" 
+                    href={project.backofficeUrl} 
+                    target="_blank" 
+                    rel="noopener noreferrer"
+                  >
+                    <svg className="fill-primary" height="1em" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M3 13h8V3H3v10zm0 8h8v-6H3v6zm10 0h8V11h-8v10zm0-18v6h8V3h-8z" />
+                    </svg>
+                    {getTranslatedText('projects.backoffice_demo', 'Backoffice')}
+                  </a>
+                )}
               </div>
             </div>
           </div>

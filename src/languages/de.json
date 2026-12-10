@@ -33,6 +33,7 @@
     "view_details": "Details ansehen",
     "github_repo": "Repo",
     "live_demo": "Demo",
+    "backoffice_demo": "Backoffice",
     "page_title": "Erkunden Sie meine Projekte",
     "page_description": "Willkommen in meinem Webentwicklungs-Projektportfolio! Jedes Projekt zeigt meine Fähigkeiten, Kreativität und mein Engagement für qualitativ hochwertige Web-Lösungen.",
     "recent_projects": "Aktuelle Projekte",
@@ -507,6 +508,52 @@
         "5": {
           "title": "Fünf Sprachen ab dem ersten Tag",
           "description": "Englisch, Spanisch, Deutsch, Französisch und Portugiesisch mit Spracherkennung des Browsers und Wechsel direkt auf dem Login-Bildschirm. Alle Texte laufen über i18n: nichts von Hand gemalt, keine halbe Übersetzung."
+        }
+      }
+    },
+    "grscup": {
+      "description": "Ganzheitliche Plattform für die Powerlifting-Meisterschaft GRS Cup (AEP-2 und AEP-3), bestehend aus dem öffentlichen Frontend grscup.com und der Betriebszentrale backoffice.grscup.com auf einem gemeinsamen Backend aus ASP.NET Core 8, SignalR und MySQL. Das Frontend bietet ein filmisches 3D-Erlebnis mit scroll-gesteuerter Kristalltrophäe und Rapier-Physikmedaillen, Livestream mit Echtzeit-Chat, kostenlosen QR-Tickets samt Kapazitätsanzeige, Athletenverzeichnis, .ics-Zeitplänen, Wohltätigkeitstombola sowie interaktiven Spielen (La Porra und GRS Fantasy). Das Backoffice steuert den gesamten Event-Lebenszyklus: Executive-Dashboard mit Telemetrie und Cmd+K-Suche, QR-Einlass- und Wiegescanner, Athletenverwaltung, Konfliktprüfung und versionierte Zeitplan-Veröffentlichung, Broadcast-Studio, auditierte Spielabrechnung, dynamische Formulare, Multi-Wettkampf-RBAC und 24-Monats-Audit-Log.",
+      "type": "Wettkampf-Plattform · Frontend & Backoffice",
+      "features": {
+        "0": {
+          "title": "Filmisches 3D-Frontend & physikbasierte Medaillen",
+          "description": "grscup.com startet mit einer scroll-gesteuerten 3D-Enthüllung der roten Kristalltrophäe und präsentiert die Auszeichnungen für Kniebeuge, Bankdrücken und Kreuzheben mit frei schwingenden 3D-Medaillen (Three.js + @react-three/rapier), Rauch, Blitzen und zweisprachiger Oberfläche (ES/EN)."
+        },
+        "1": {
+          "title": "Livestream-Hub mit Echtzeit-Chat über SignalR",
+          "description": "Die Seite /en-directo kombiniert einen datenschutzfreundlichen YouTube-/Twitch-Player, synchronisierten Countdown bis zum nächsten Wettkampfblock, moderierten SignalR-Echtzeit-Chat, Spender-Ticker und direkten Zugang zu den Porra-Märkten."
+        },
+        "2": {
+          "title": "Kostenlose mobile QR-Tickets & Live-Auslastung pro Session",
+          "description": "Besucher reservieren kostenlose Eintrittskarten pro Wettkampftag (bis zu 400 Plätze pro Session, 1.200 insgesamt) und erhalten sofort einen mobilen QR-Pass für den Einlass, inklusive Live-Auslastungsbalken und automatischer Warteliste."
+        },
+        "3": {
+          "title": "Wettkampfzeitpläne, Athletenverzeichnis & .ICS-Kalender",
+          "description": "Durchsuche AEP-2- und AEP-3-Gruppen nach Tag, Gewichtsklasse oder Athlet, filtere das Verzeichnis von über 110 bestätigten Athleten mit öffentlichen Profilen und exportiere eine .ics-Datei mit automatischen Erinnerungen 30 Minuten vor Beginn."
+        },
+        "4": {
+          "title": "GRS Fantasy & Live-Tippspiel (La Porra)",
+          "description": "Gamification ohne echtes Geld: Fans stellen in privaten GRS-Fantasy-Räumen 5er-Teams mit Transfermarkt und Rangliste zusammen und setzen in La Porra virtuelle Münzen auf Gewichtsklassensieger, besten IPF-GL-Wert und Bestleistungen."
+        },
+        "5": {
+          "title": "Executive-Backoffice mit Live-KPIs & globaler Cmd+K-Suche",
+          "description": "backoffice.grscup.com bündelt alle Live-Kennzahlen: reservierte Tickets, Besucherzahl, bestätigte Athleten (123/150), Tagesdiagramme, Auslastung pro Session, Start-Checkliste, sofortige Cmd+K-Suche und Berichtsexport mit einem Klick."
+        },
+        "6": {
+          "title": "QR-Einlasskontrolle & Live-Störungsmonitor",
+          "description": "Operative Konsole für Publikumseinlass und Athletenwaage mit Kamera-QR-Scanner, Live-Zähler der anwesenden Personen, Scans pro Minute, Warnungen bei Duplikaten oder ungültigen Codes sowie Protokoll pro Kontrollpunkt."
+        },
+        "7": {
+          "title": "Zeitplan-Editor mit Konflikterkennung & Versionierung",
+          "description": "Erstelle Sessions, ordne Athleten und Klassen zu, erkenne Überschneidungen oder gemischte Kategorien automatisch vor dem Veröffentlichen und verwalte Versionen (v7 → v8) mit gezielter Benachrichtigung nur bei tatsächlichen Änderungen."
+        },
+        "8": {
+          "title": "Broadcast-Studio, Spielsteuerung & Wohltätigkeitstombola",
+          "description": "Steuere YouTube-/Twitch-Signale für Vorlauf, Live und Wiederholung mit Live-Vorschau, verwalte Porra- und Fantasy-Märkte (1,9 Mio. Münzen mit automatischer Sperre beim 2. Versuch und auditierter Abrechnung) und sortiere Tombola-Preise per Drag-and-Drop."
+        },
+        "9": {
+          "title": "Kapazitätssteuerung, dynamische Formulare & 24-Monats-Audit",
+          "description": "Verwalte Kontingente und Wartelisten samt CSV-Export, erstelle Formulare für Speaker oder Helfer mit E-Mail-/WhatsApp-Links, steuere Multi-Wettkampf-RBAC-Rollen und prüfe jede Systemaktion im unveränderlichen 24-Monats-Audit-Log."
         }
       }
     }

@@ -252,6 +252,7 @@ const getTechIcon = (techName) => {
 // Function to get company website URL
 const getCompanyWebsite = (companyName) => {
   const companyUrls = {
+    "grscup": "https://grscup.com",
     "hero budget app": "https://herobudgetapp.jaimedigitalstudio.com",
     "tour to valencia": "https://www.tourtovalencia.com/",
     "centro neuro expresion": "https://centroneuroexpresion.com/",
@@ -495,16 +496,18 @@ const styles = StyleSheet.create({
   },
   achievement: {
     fontSize: 9,
-    marginLeft: 10,
+    marginLeft: 6,
     marginTop: 2,
+    flex: 1,
+    lineHeight: 1.35,
   },
   bulletPoint: {
     width: 3,
     height: 3,
     borderRadius: 1.5,
     backgroundColor: "#333",
-    marginRight: 5,
-    marginTop: 3,
+    marginRight: 4,
+    marginTop: 5,
   },
   skillCategory: {
     fontSize: 12,
@@ -653,7 +656,7 @@ const styles = StyleSheet.create({
 
 // CV PDF Document Component
 const CVPdfDocument = ({ data }) => {
-  const t = getTranslationFunction();
+  const t = getTranslationFunction(data.language);
 
   return (
     <Document title={`${data.personal.name} - ${data.personal.title} - CV`} author={data.personal.name} subject="Curriculum Vitae" keywords="cv, resume, curriculum, portfolio" producer="Jaime Digital Studio CV Generator" creator="Jaime Digital Studio">
@@ -701,8 +704,8 @@ const CVPdfDocument = ({ data }) => {
         <View style={styles.section}>
           <Text style={styles.sectionTitle}>{t("cv.sections.experience")}</Text>
           <View style={styles.experienceContainer}>
-            {data.experience.slice(0, 2).map((exp, index) => (
-              <View key={`exp-${index}`} style={styles.experienceCard}>
+            {data.experience.map((exp, index) => (
+              <View key={`exp-${index}`} style={styles.experienceCard} wrap={false}>
                 <View style={styles.row}>
                   <Text style={styles.company}>{exp.company}</Text>
                   <Text style={styles.periodTag}>{exp.period}</Text>
@@ -718,7 +721,7 @@ const CVPdfDocument = ({ data }) => {
                 </View>
                 <Text style={[styles.description, { lineHeight: 1.5 }]}>{exp.description}</Text>
                 {exp.achievements.map((achievement, i) => (
-                  <View key={`exp-${index}-ach-${i}`} style={[styles.row, { alignItems: "center" }]}>
+                  <View key={`exp-${index}-ach-${i}`} style={[styles.row, { alignItems: "flex-start" }]}>
                     <View style={styles.bulletPoint} />
                     <Text style={styles.achievement}>{achievement}</Text>
                   </View>
@@ -735,49 +738,6 @@ const CVPdfDocument = ({ data }) => {
             ))}
           </View>
         </View>
-      </Page>
-
-      {/* Second Page - Continuing Experience and Other Sections */}
-      <Page size="A4" style={styles.page}>
-        {/* Continuing Experience Section */}
-        <View style={styles.section}>
-          <View style={styles.experienceContainer}>
-            {data.experience.slice(2).map((exp, index) => (
-              <View key={`exp-${index + 2}`} style={styles.experienceCard}>
-                <View style={styles.row}>
-                  <Text style={styles.company}>{exp.company}</Text>
-                  <Text style={styles.periodTag}>{exp.period}</Text>
-                </View>
-                <View style={styles.row}>
-                  <View style={{ flexDirection: "row", alignItems: "center", flex: 1 }}>
-                    <Text style={styles.position}>{exp.position}</Text>
-                    <View style={[styles.locationContainer, { marginLeft: 8 }]}>
-                      <LocationIconSmall />
-                      <Text style={styles.location}>{exp.location}</Text>
-                    </View>
-                  </View>
-                </View>
-                <Text style={[styles.description, { lineHeight: 1.5 }]}>{exp.description}</Text>
-                {exp.achievements.map((achievement, i) => (
-                  <View key={`exp-${index + 2}-ach-${i}`} style={[styles.row, { alignItems: "center" }]}>
-                    <View style={styles.bulletPoint} />
-                    <Text style={styles.achievement}>{achievement}</Text>
-                  </View>
-                ))}
-                {getCompanyWebsite(exp.company) && (
-                  <View style={{ alignItems: "center" }}>
-                    <Link src={getCompanyWebsite(exp.company)} style={styles.companyWebsiteButton}>
-                      {t("cv.actions.visit_website")}
-                    </Link>
-                    <Text style={styles.companyWebsiteUrl}>{getCompanyWebsite(exp.company)}</Text>
-                  </View>
-                )}
-              </View>
-            ))}
-          </View>
-        </View>
-
-
       </Page>
 
       {/* Third Page - Education Section */}
@@ -882,18 +842,25 @@ const CVPdfDocument = ({ data }) => {
           <Text style={styles.sectionTitle}>{t("cv.sections.projects")}</Text>
           {(data.projects ?? []).map((p, i) => {
             const link = [p.url, p.github].find((u) => typeof u === "string" && u.startsWith("http"));
+            const typeKey = p.slug ? `projects.${p.slug}.type` : null;
+            const descKey = p.slug ? `projects.${p.slug}.description` : null;
+            const translatedType = typeKey ? t(typeKey) : null;
+            const translatedDesc = descKey ? t(descKey) : null;
+            const projectType = translatedType && translatedType !== typeKey ? translatedType : p.type;
+            const projectDesc = translatedDesc && translatedDesc !== descKey ? translatedDesc : p.description;
             return (
               <View key={`proj-${i}`} style={styles.projectItem}>
                 <Text style={styles.projectTitle}>{p.name}</Text>
-                {p.type ? <Text style={styles.projectType}>{p.type}</Text> : null}
+                {projectType ? <Text style={styles.projectType}>{projectType}</Text> : null}
                 <Text style={styles.projectSlug}>slug: {p.slug}</Text>
-                <Text style={styles.projectDescription}>{p.description}</Text>
+                <Text style={styles.projectDescription}>{projectDesc}</Text>
                 <View style={styles.techRow}>
                   {(p.tech ?? []).map((tech, j) => (
                     <Text key={`proj-${i}-tech-${j}`} style={styles.projectTech}>{tech}</Text>
                   ))}
                 </View>
                 {link && <Text style={styles.projectLink}>{link}</Text>}
+                {p.backofficeUrl && <Text style={styles.projectLink}>{p.backofficeUrl}</Text>}
               </View>
             );
           })}

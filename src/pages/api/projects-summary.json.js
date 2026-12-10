@@ -13,6 +13,7 @@ export async function GET() {
     type: p.type,
     description: p.description,
     image: p.image,
+    ...(p.covers ? { covers: p.covers } : {}),
     tech: p.tech,
   }));
   return new Response(JSON.stringify(data), {

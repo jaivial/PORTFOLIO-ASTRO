@@ -33,6 +33,7 @@
     "view_details": "View details",
     "github_repo": "Repo",
     "live_demo": "Demo",
+    "backoffice_demo": "Backoffice",
     "page_title": "Explore my projects",
     "page_description": "Welcome to my web development project portfolio! Each project showcases my skills, creativity and dedication to deliver quality web solutions.",
     "recent_projects": "Recent Projects",
@@ -507,6 +508,52 @@
         "5": {
           "title": "Five languages from day one",
           "description": "English, Spanish, German, French and Portuguese with browser language detection and switching on the login screen itself. Every string goes through i18n: nothing hand-painted, no half-translated language."
+        }
+      }
+    },
+    "grscup": {
+      "description": "End-to-end platform for the GRS Cup powerlifting championship (AEP-2 & AEP-3), uniting the public frontend at grscup.com and the operations command center at backoffice.grscup.com over a shared ASP.NET Core 8 + SignalR + MySQL backend. The frontend delivers a cinematic 3D experience with a scroll-driven crimson crystal trophy and Rapier physics medals, live streaming with real-time chat, free QR ticketing with live session capacity, an athlete directory, downloadable .ics schedules, a charity raffle and live fan games (La Porra & GRS Fantasy). The backoffice runs the entire competition lifecycle: executive KPI dashboard with Cmd+K global search, door & weigh-in QR scanner, athlete management, conflict-aware versioned schedule publishing, live broadcast studio, audited prediction market settlement, dynamic forms, multi-competition RBAC and a 24-month immutable audit log.",
+      "type": "Championship Platform · Frontend & Backoffice",
+      "features": {
+        "0": {
+          "title": "Cinematic 3D frontend & physics-driven hanging medals",
+          "description": "grscup.com opens with a scroll-driven crimson crystal trophy reveal and showcases squat, bench press and deadlift awards with 3D hanging medals driven by real rigid-body physics (Three.js + @react-three/rapier), atmospheric smoke, lightning and full ES/EN localization."
+        },
+        "1": {
+          "title": "Live broadcast page with real-time SignalR chat",
+          "description": "The /en-directo hub combines a privacy-enhanced YouTube/Twitch stream player, live countdown to the next flight, moderated real-time SignalR spectator chat, donor ticker and direct jump links into active prediction markets."
+        },
+        "2": {
+          "title": "Free mobile QR ticketing & real-time session capacity",
+          "description": "Spectators reserve free tickets per competition day (up to 400 seats per session, 1,200 total) and instantly receive a mobile QR pass ready for door scanning, complete with live seat occupancy bars and automatic waitlists."
+        },
+        "3": {
+          "title": "Competition schedules, athlete directory & .ICS calendar sync",
+          "description": "Browse AEP-2 and AEP-3 flights by day, weight class or lifter, filter the roster of 110+ confirmed athletes with public profiles and export an .ics calendar file with automatic 30-minute pre-session reminders."
+        },
+        "4": {
+          "title": "GRS Fantasy & live prediction markets (La Porra)",
+          "description": "Zero-real-money gamification engine: fans draft 5-lifter squads in private GRS Fantasy rooms with live market transfers and leaderboards, and wager virtual coins in La Porra on category winners, best IPF GL and top lifts."
+        },
+        "5": {
+          "title": "Executive backoffice with live KPIs & Cmd+K global search",
+          "description": "backoffice.grscup.com centralizes real-time competition telemetry: reserved tickets, headcount, confirmed athletes (123/150), daily reservation charts, per-session occupancy, launch readiness checklist, instant Cmd+K search and one-click report exports."
+        },
+        "6": {
+          "title": "Door QR check-in scanner & live incident monitor",
+          "description": "Operational desk for public venue entry and athlete weigh-in featuring a camera QR reader, live inside-venue counter, scans-per-minute graph, duplicate or invalid pass alerts and per-station scan logs."
+        },
+        "7": {
+          "title": "Conflict-aware schedule builder & versioned publishing",
+          "description": "Assemble sessions, assign lifters and weight classes, automatically flag overlaps or mixed-category conflicts before going live and publish versioned schedules (v7 → v8) notifying only athletes whose slot changed."
+        },
+        "8": {
+          "title": "Broadcast studio, games governance & charity raffle control",
+          "description": "Manage pre-event, live and replay YouTube/Twitch streams with a live preview, govern Porra and Fantasy markets (1.9M virtual coins with automatic lock on the 2nd attempt and audited settlement) and drag-and-drop charity raffle prizes."
+        },
+        "9": {
+          "title": "Capacity control, dynamic forms & 24-month immutable audit log",
+          "description": "Manage session quotas and automatic waitlists with CSV exports, build athlete and volunteer forms distributed via email/WhatsApp, enforce multi-competition RBAC roles and inspect every platform action in a 24-month audit trail."
         }
       }
     }

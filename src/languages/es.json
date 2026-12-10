@@ -33,6 +33,7 @@
     "view_details": "Ver detalles",
     "github_repo": "Repo",
     "live_demo": "Demo",
+    "backoffice_demo": "Backoffice",
     "page_title": "Explora mis proyectos",
     "page_description": "¡Bienvenido a mi portfolio de proyectos de desarrollo web! Cada proyecto exhibe mis habilidades, creatividad y dedicación para ofrecer soluciones web de calidad.",
     "recent_projects": "Proyectos recientes",
@@ -507,6 +508,52 @@
         "5": {
           "title": "Cinco idiomas desde el primer día",
           "description": "Inglés, español, alemán, francés y portugués con detección de idioma del navegador y cambio en la propia pantalla de acceso. Toda la copy pasa por i18n: ninguna cadena pintada a mano, ningún idioma a medias."
+        }
+      }
+    },
+    "grscup": {
+      "description": "Plataforma integral para el campeonato de powerlifting GRS Cup (AEP-2 y AEP-3), formada por el frontend público grscup.com y el centro de operaciones backoffice.grscup.com sobre un backend compartido ASP.NET Core 8 + SignalR + MySQL. El frontend ofrece una experiencia cinemática 3D con trofeo scroll-driven y medallas con física Rapier, retransmisión en directo con chat en tiempo real, entradas gratuitas con código QR y control de aforo, directorio de atletas, horarios descargables (.ics), rifa solidaria y juegos interactivos (La Porra y GRS Fantasy). El backoffice gobierna todo el ciclo del evento: dashboard ejecutivo con telemetría y búsqueda Cmd+K, escáner QR de puerta y pesaje, gestor de atletas, editor de horarios con detección de conflictos y publicación versionada, estudio de retransmisión, gobernanza auditada de mercados, formularios dinámicos, RBAC multi-competición y auditoría de 24 meses.",
+      "type": "Plataforma de Competición · Frontend & Backoffice",
+      "features": {
+        "0": {
+          "title": "Frontend cinematográfico 3D y medallas físicas interactivas",
+          "description": "grscup.com abre con una coreografía scroll-driven del trofeo de cristal carmesí y presenta los premios de sentadilla, press de banca y peso muerto con medallas 3D colgantes simuladas con física real (Three.js + @react-three/rapier), humo, relámpagos y soporte bilingüe ES/EN."
+        },
+        "1": {
+          "title": "Retransmisión en directo con chat SignalR en tiempo real",
+          "description": "La página /en-directo integra la emisión de YouTube/Twitch sin cookies, cuenta atrás sincronizada al próximo bloque de competición, chat moderado en tiempo real sobre SignalR, pestaña de donantes y acceso directo a los mercados de la Porra."
+        },
+        "2": {
+          "title": "Entradas gratuitas con pase QR móvil y aforo por sesión",
+          "description": "Los asistentes reservan entrada gratuita para cada jornada (hasta 400 plazas por sesión, 1.200 en total) y reciben al instante un pase digital con código QR listo para escanear en puerta, con barra de ocupación en vivo y lista de espera automática."
+        },
+        "3": {
+          "title": "Horarios de competición, directorio de atletas y calendario .ICS",
+          "description": "Consulta por día, categoría de peso o atleta los grupos AEP-2 y AEP-3, filtra el directorio de más de 110 atletas confirmados con perfiles públicos y descarga el archivo .ics con recordatorios automáticos 30 minutos antes de cada sesión."
+        },
+        "4": {
+          "title": "GRS Fantasy y La Porra en directo",
+          "description": "Motor gamificado sin dinero real: los fans crean alineaciones de 5 atletas en salas privadas de GRS Fantasy (con mercado y clasificación en vivo) y apuestan monedas virtuales en La Porra por ganador de categoría, mejor IPF GL y récords por movimiento."
+        },
+        "5": {
+          "title": "Backoffice ejecutivo con KPIs y búsqueda global Cmd+K",
+          "description": "backoffice.grscup.com centraliza las métricas de la competición en tiempo real: entradas reservadas, asistentes, atletas confirmados (123/150), gráfica de reservas por día, aforo por sesión, checklist de puesta en marcha, búsqueda instantánea Cmd+K y exportación de informes."
+        },
+        "6": {
+          "title": "Check-in de puerta con lector QR y monitor de incidencias",
+          "description": "Control operativo para acceso del público y pesaje de atletas mediante escáner QR con cámara, métricas de personas dentro, escaneos por minuto, alertas de duplicados o códigos inválidos y trazabilidad de cada puesto de control."
+        },
+        "7": {
+          "title": "Editor de horarios con detección de conflictos y publicación versionada",
+          "description": "Construye sesiones, asigna atletas y categorías, detecta solapamientos o mezclas de categorías automáticamente antes de publicar y gestiona versiones (v7 → v8) notificando solo a los atletas cuyo horario cambia."
+        },
+        "8": {
+          "title": "Estudio de retransmisión, gobernanza de juegos y rifa solidaria",
+          "description": "Controla la señal de YouTube/Twitch en fases pre/directo/repetición con vista previa en vivo, gobierna los mercados de Porra y Fantasy (1,9 M de monedas con cierre automático en el segundo intento y liquidación auditada) y ordena los premios de la rifa solidaria."
+        },
+        "9": {
+          "title": "Gestión de aforo, formularios dinámicos y auditoría de 24 meses",
+          "description": "Administra cupos y listas de espera por jornada con exportación CSV, crea formularios para speakers o voluntarios con enlaces por email/WhatsApp, gestiona roles RBAC multi-competición y audita cada evento del sistema con retención de 24 meses."
         }
       }
     }
