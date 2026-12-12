@@ -511,6 +511,29 @@
         }
       }
     },
+    "las-siete-farolas": {
+      "type": "Plataformas 3D para móvil",
+      "play": "Jugar ahora",
+      "description": "Siete farolas separan a Ruperto y Pepe de su abuelo, Don Rupertino. En este juego de navegador puedes cruzar Villa Mandarina con el doble salto de Ruperto o lanzar a Bolita y salir corriendo tras ella con Pepe. Gira la cámara con el dedo para buscar la siguiente plataforma. Cada mundo tiene menos luz, hasta llegar a las escaleras del faro.",
+      "features": {
+        "0": {
+          "title": "01 · Del volumen al pelaje",
+          "description": "Construí a Ruperto pieza a pieza en C++20. Primero comprobé la silueta con un único material. Después dibujé las rayas del pelaje en coordenadas locales con GLSL. Así, cuando el gato gira, las manchas se mueven con él. La vista trasera me sirvió para ajustar la cola y el pañuelo que ves durante la carrera."
+        },
+        "1": {
+          "title": "02 · Cómo corre Pepe",
+          "description": "Enlacé las patas, la cabeza y la cola al cuerpo mediante una jerarquía de articulaciones. Las cuatro poses muestran cómo Pepe alterna los apoyos. Las orejas y los párpados tienen controles propios para que pueda parpadear en mitad de un salto."
+        },
+        "2": {
+          "title": "03 · Catorce criaturas",
+          "description": "Diseñé dos rivales por mundo. Las pinzas, las aletas y las alas permiten distinguirlos incluso a distancia. Tres niveles de dificultad regulan su comportamiento. Si Ruperto los alcanza con su giro o Pepe los placa, se retiran en una burbuja."
+        },
+        "3": {
+          "title": "04 · Un camino de luces",
+          "description": "Modelé la farola, la pelota y la torre a partir de perfiles y curvas en C++. El amarillo une las pelotas que suman puntos con la luz que marca la meta. Compilé el juego a WebAssembly y usé WebGL 2 para dibujar las piezas repetidas en grupos. Web Audio sincroniza los saltos y las recogidas con los efectos de Instinct."
+        }
+      }
+    },
     "grscup": {
       "description": "Plataforma integral para el campeonato de powerlifting GRS Cup (AEP-2 y AEP-3), formada por el frontend público grscup.com y el centro de operaciones backoffice.grscup.com sobre un backend compartido ASP.NET Core 8 + SignalR + MySQL. El frontend ofrece una experiencia cinemática 3D con trofeo scroll-driven y medallas con física Rapier, retransmisión en directo con chat en tiempo real, entradas gratuitas con código QR y control de aforo, directorio de atletas, horarios descargables (.ics), rifa solidaria y juegos interactivos (La Porra y GRS Fantasy). El backoffice gobierna todo el ciclo del evento: dashboard ejecutivo con telemetría y búsqueda Cmd+K, escáner QR de puerta y pesaje, gestor de atletas, editor de horarios con detección de conflictos y publicación versionada, estudio de retransmisión, gobernanza auditada de mercados, formularios dinámicos, RBAC multi-competición y auditoría de 24 meses.",
       "type": "Plataforma de Competición · Frontend & Backoffice",

@@ -1,19 +1,19 @@
 import React, { useState, useEffect } from 'react';
 import { useTranslations } from '../utils/translations';
 
-function Project() {
+function Project({ summaryUrl = "/api/projects-summary.json" }) {
   const t = useTranslations();
   const [data, setData] = useState(null);
   const [loaded, setLoaded] = useState(false);
 
   useEffect(() => {
     let cancelled = false;
-    fetch('/api/projects-summary.json')
+    fetch(summaryUrl)
       .then(r => r.ok ? r.json() : null)
       .then(j => { if (!cancelled) { setData(j); setLoaded(true); } })
       .catch(() => { if (!cancelled) setLoaded(true); });
     return () => { cancelled = true; };
-  }, []);
+  }, [summaryUrl]);
 
   // Helper function to get translated text with fallback
   const getTranslatedText = (key, fallback) => {
@@ -54,7 +54,7 @@ function Project() {
                   href={`/projects/${item.slug}`} 
                   className="relative mx-auto overflow-hidden rounded-xl bg-transparent border border-1 border-primary border-opacity-25 shadow-xl group transition-all duration-300 hover:shadow-2xl hover:scale-[1.02] w-full"
                 >
-                  <div className="bg-transparent relative overflow-hidden h-80 xl:h-[500px] w-full">
+                  <div className={`bg-transparent relative overflow-hidden w-full ${item.covers?.naturalRatio ? "aspect-square min-[480px]:aspect-video sm:aspect-square xl:aspect-[3/4]" : "h-80 xl:h-[500px]"}`}>
                     <picture className="block w-full h-full">
                       {item.covers && (
                         <>

@@ -117,6 +117,7 @@ export default function ImageCarouselModal({ images, title, projectSlug }) {
   const imageSrc = typeof currentImage === "string" ? currentImage : currentImage.url || currentImage.src || (currentImage.default && currentImage.default.src) || "";
 
   const getImageClassName = () => {
+    if (projectSlug === "las-siete-farolas") return "mx-auto max-h-[65vh] w-auto max-w-full aspect-[9/16] object-contain rounded-lg";
     if (projectSlug === "hero-budget") {
       return "h-auto object-contain rounded-lg max-[500px]:w-full min-[500px]:h-[70vh] min-[500px]:w-auto";
     }

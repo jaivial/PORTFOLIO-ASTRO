@@ -1,4 +1,6 @@
 ---
+import { createHash } from "node:crypto";
+import { getData } from "../utils/projects";
 import Layout from "../layouts/Layout.astro";
 import Header from "../components/Header.astro";
 import Hero from "../components/Hero.astro";
@@ -10,6 +12,9 @@ import Footer from "../components/Footer.jsx";
 import Blogcard from "../components/Blogcard.astro";
 import NavBar from "../components/NavBar";
 import LanguageProvider from "../components/LanguageProvider";
+
+// Nginx serves static JSON as immutable. Refresh the URL when the catalogue changes.
+const catalogueVersion = createHash("sha256").update(JSON.stringify(getData())).digest("hex").slice(0, 12);
 ---
 
 <Layout title="Jaime Digital Studio">
@@ -19,7 +24,7 @@ import LanguageProvider from "../components/LanguageProvider";
       <Header transition:animate="fade" />
       <Hero />
       <About client:visible />
-      <Project client:visible />
+      <Project summaryUrl={`/api/projects-summary.json?v=${catalogueVersion}`} client:visible />
       <Timeline client:only="react" />
       <Contact client:visible />
       <Footer client:visible />

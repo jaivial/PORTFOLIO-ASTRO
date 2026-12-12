@@ -136,7 +136,7 @@ export default function VideoCarouselModal({ videos, title }) {
       <div className="video-carousel-container">
         <div className="relative group">
           <div onClick={openModal} className="cursor-pointer relative">
-            <video src={videoSrc} poster={posterSrc} className="w-full h-auto object-cover rounded-lg" preload="metadata" muted />
+            <video src={videoSrc} poster={posterSrc} className={currentVideo.vertical ? "mx-auto max-h-[65vh] w-auto max-w-full aspect-[9/16] object-contain rounded-lg" : "w-full h-auto object-cover rounded-lg"} preload="metadata" muted />
             <div className="absolute inset-0 bg-black bg-opacity-30 flex items-center justify-center group-hover:bg-opacity-50 transition-all duration-300 rounded-lg">
               <div className="bg-white bg-opacity-90 rounded-full p-4 group-hover:scale-110 transition-transform duration-300">
                 <svg className="w-8 h-8 text-gray-800" fill="currentColor" viewBox="0 0 24 24">
