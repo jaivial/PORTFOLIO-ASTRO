@@ -1,3 +1,4 @@
+import spanish from '../languages/es.json';
 import { toWebPCached, addCacheBusting } from './images.js';
 
 // Base image URLs - automatically converted to WebP with cache-busting
@@ -1575,6 +1576,9 @@ const miniTuiFeatures = [
     }
 ];
 
+const farolasText = spanish.projects['las-siete-farolas'];
+const farolas = `${__CDN_URL__}/portfolio/las-siete-farolas/v1`;
+
 const data = [
   {
     id: 2,
@@ -2360,6 +2364,42 @@ const data = [
         videos: [
             { url: `${__CDN_URL__}/videos/grscup/grscup-promo-epic.mp4`, title: "GRSCUP — Epic Launch Trailer (Frontend & Backoffice)" },
             { url: `${__CDN_URL__}/videos/grscup/grscup-backoffice-showcase.mp4`, title: "GRSCUP — Backoffice & Live Operations Showcase" }
+        ]
+    },
+    {
+        id: 97,
+        name: "Las siete farolas",
+        title: "Ruperto y Pepe · Las siete farolas",
+        slug: "las-siete-farolas",
+        date: "2026-12-12",
+        url: "https://farolas.menustudioai.com/",
+        demoLabel: "projects.las-siete-farolas.play",
+        type: farolasText.type,
+        description: farolasText.description,
+        tech: ["C++20", "WebAssembly", "WebGL 2", "GLSL", "JavaScript", "Web Audio", "Nginx"],
+        image: { src: `${farolas}/standard.webp` },
+        covers: {
+            square: `${farolas}/square.webp`,
+            wide: `${farolas}/wide.webp`,
+            standard: `${farolas}/standard.webp`,
+            portrait: `${farolas}/portrait.webp`,
+            naturalRatio: true
+        },
+        features: ["model", "rig", "cast", "props"].map((file, index) => ({
+            ...farolasText.features[index],
+            image: { src: `${farolas}/${file}.webp` }
+        })),
+        videos: [
+            { url: `${farolas}/ruperto.mp4`, poster: `${farolas}/giro.webp`, title: "Ruperto · Villa Mandarina", vertical: true },
+            { url: `${farolas}/pepe.mp4`, poster: `${farolas}/gruta.webp`, title: "Pepe · La gruta sumergida", vertical: true }
+        ],
+        images: [
+            { url: `${farolas}/villa.webp`, alt: "Ruperto en Villa Mandarina" },
+            { url: `${farolas}/giro.webp`, alt: "Giro de Ruperto" },
+            { url: `${farolas}/salto.webp`, alt: "Salto entre plataformas" },
+            { url: `${farolas}/gruta.webp`, alt: "Pepe en la gruta sumergida" },
+            { url: `${farolas}/pepe.webp`, alt: "Pepe en el aire" },
+            { url: `${farolas}/placaje.webp`, alt: "Pepe persigue a Bolita" }
         ]
     }
 ]

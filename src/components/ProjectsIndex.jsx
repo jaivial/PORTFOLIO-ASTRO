@@ -247,7 +247,7 @@ function ProjectsIndex({ projects, allTechnologies }) {
                       </>
                     )}
                     <img
-                      className={`w-full h-80 xl:h-[700px] hover:opacity-90 transition-opacity ${
+                      className={`w-full ${item.covers?.naturalRatio ? "aspect-square sm:aspect-video lg:aspect-[4/3] xl:aspect-[3/4]" : "h-80 xl:h-[700px]"} hover:opacity-90 transition-opacity ${
                         item.slug === "hero-budget"
                           ? "object-scale-down object-center"
                           : item.covers

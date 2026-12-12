@@ -511,6 +511,29 @@
         }
       }
     },
+    "las-siete-farolas": {
+      "type": "3D-Plattformspiel für Mobilgeräte",
+      "play": "Jetzt spielen",
+      "description": "Sieben Laternen trennen Ruperto und Pepe von ihrem Großvater Don Rupertino. Überquere Villa Mandarina mit Rupertos Doppelsprung oder wirf als Pepe den Ball Bolita und renne ihm nach. Drehe die Kamera mit dem Finger, um die nächste Plattform zu finden. Bis zur Leuchtturmtreppe wird jede Welt dunkler. Das Spiel läuft im mobilen Browser.",
+      "features": {
+        "0": {
+          "title": "01 · Von der Form zum Fell",
+          "description": "Ich habe Ruperto in C++20 Stück für Stück aufgebaut und seine Silhouette mit einem einzigen Material geprüft. Die Fellstreifen habe ich in GLSL in lokalen Koordinaten gezeichnet. So drehen sie sich mit der Katze mit. In der Rückansicht konnte ich Schwanz und Halstuch für die Laufperspektive anpassen."
+        },
+        "1": {
+          "title": "02 · So läuft Pepe",
+          "description": "Über eine Gelenkhierarchie habe ich Beine, Kopf und Schwanz mit dem Körper verbunden. Die vier Posen zeigen, wie Pepe sein Gewicht von Pfote zu Pfote verlagert. Ohren und Augenlider lassen sich separat steuern, sodass Pepe auch im Sprung blinzeln kann."
+        },
+        "2": {
+          "title": "03 · Vierzehn Kreaturen",
+          "description": "Für jede Welt habe ich zwei Gegner entworfen. Scheren, Flossen und Flügel machen sie schon von Weitem erkennbar. Drei Schwierigkeitsstufen beeinflussen ihr Verhalten. Nach Rupertos Wirbel oder Pepes Ansturm schweben sie in einer Blase davon."
+        },
+        "3": {
+          "title": "04 · Eine Spur aus Licht",
+          "description": "Laterne, Ball und Turm entstanden aus Kurven und Profilen in C++. Gelb verbindet die Bälle, die Punkte bringen, mit dem Licht am Ziel. Ich habe das Spiel zu WebAssembly kompiliert. WebGL 2 zeichnet wiederkehrende Teile in Gruppen. Web Audio spielt beim Springen und Sammeln die Effekte von Instinct ab."
+        }
+      }
+    },
     "grscup": {
       "description": "Ganzheitliche Plattform für die Powerlifting-Meisterschaft GRS Cup (AEP-2 und AEP-3), bestehend aus dem öffentlichen Frontend grscup.com und der Betriebszentrale backoffice.grscup.com auf einem gemeinsamen Backend aus ASP.NET Core 8, SignalR und MySQL. Das Frontend bietet ein filmisches 3D-Erlebnis mit scroll-gesteuerter Kristalltrophäe und Rapier-Physikmedaillen, Livestream mit Echtzeit-Chat, kostenlosen QR-Tickets samt Kapazitätsanzeige, Athletenverzeichnis, .ics-Zeitplänen, Wohltätigkeitstombola sowie interaktiven Spielen (La Porra und GRS Fantasy). Das Backoffice steuert den gesamten Event-Lebenszyklus: Executive-Dashboard mit Telemetrie und Cmd+K-Suche, QR-Einlass- und Wiegescanner, Athletenverwaltung, Konfliktprüfung und versionierte Zeitplan-Veröffentlichung, Broadcast-Studio, auditierte Spielabrechnung, dynamische Formulare, Multi-Wettkampf-RBAC und 24-Monats-Audit-Log.",
       "type": "Wettkampf-Plattform · Frontend & Backoffice",
