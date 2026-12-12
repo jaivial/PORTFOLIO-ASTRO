@@ -511,6 +511,29 @@
         }
       }
     },
+    "las-siete-farolas": {
+      "type": "Mobile 3D platformer",
+      "play": "Play now",
+      "description": "Seven streetlights stand between Ruperto, Pepe and their grandfather, Don Rupertino. Cross Villa Mandarina with Ruperto’s double jump or throw Bolita and dash after it as Pepe. Drag to turn the camera and find your next landing. Each world grows darker on the way to the lighthouse stairs. The game runs in a mobile browser.",
+      "features": {
+        "0": {
+          "title": "01 · From shapes to fur",
+          "description": "I built Ruperto piece by piece in C++20 and checked his silhouette with a single material. I then drew his stripes in local coordinates with GLSL so they follow him as he turns. The rear view helped me refine the tail and scarf you see while running."
+        },
+        "1": {
+          "title": "02 · How Pepe runs",
+          "description": "I linked the legs, head and tail to the body through a joint hierarchy. These four poses show Pepe shifting his weight from paw to paw. Separate ear and eyelid controls let him blink in midair."
+        },
+        "2": {
+          "title": "03 · Fourteen creatures",
+          "description": "I designed two opponents per world. Claws, fins and wings make them easy to tell apart at a distance. Three difficulty settings change their behaviour. When Ruperto spins into them or Pepe tackles them, they float away in a bubble."
+        },
+        "3": {
+          "title": "04 · A trail of lights",
+          "description": "I modelled the lamp, ball and tower from curves and profiles in C++. Yellow connects the balls you collect for points to the light that marks the goal. I compiled the game to WebAssembly and used WebGL 2 to draw repeated parts in batches. Web Audio triggers Instinct’s effects as you jump and collect balls."
+        }
+      }
+    },
     "grscup": {
       "description": "End-to-end platform for the GRS Cup powerlifting championship (AEP-2 & AEP-3), uniting the public frontend at grscup.com and the operations command center at backoffice.grscup.com over a shared ASP.NET Core 8 + SignalR + MySQL backend. The frontend delivers a cinematic 3D experience with a scroll-driven crimson crystal trophy and Rapier physics medals, live streaming with real-time chat, free QR ticketing with live session capacity, an athlete directory, downloadable .ics schedules, a charity raffle and live fan games (La Porra & GRS Fantasy). The backoffice runs the entire competition lifecycle: executive KPI dashboard with Cmd+K global search, door & weigh-in QR scanner, athlete management, conflict-aware versioned schedule publishing, live broadcast studio, audited prediction market settlement, dynamic forms, multi-competition RBAC and a 24-month immutable audit log.",
       "type": "Championship Platform · Frontend & Backoffice",
