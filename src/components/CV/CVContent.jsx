@@ -478,6 +478,19 @@ const CVContent = ({ data, activeSection, darkMode }) => {
               }
             />
 
+            {/* SEO & AI Section */}
+            <SkillSection
+              title={t('timeline.seo_ai')}
+              bgColor="bg-gradient-to-r from-emerald-500/10 to-sky-500/10"
+              skills={["SEO", "Google Search Console", "AI Image Generation"]}
+              darkMode={darkMode}
+              icon={
+                <svg className={`w-6 h-6 ${darkMode ? 'text-white' : 'text-gray-900'}`} fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M9.4 16.6 4.8 12l4.6-4.6L8 6l-6 6 6 6 1.4-1.4Zm5.2 0 4.6-4.6-4.6-4.6L16 6l6 6-6 6-1.4-1.4Z"></path>
+                </svg>
+              }
+            />
+
             {/* Tools & Others Section */}
             <SkillSection
               title={t('timeline.tools')}

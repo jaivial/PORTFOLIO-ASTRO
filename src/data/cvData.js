@@ -17,7 +17,7 @@ const cvData = {
     en: {
         personal: {
             name: "Jaime Digital Studio",
-            title: "Full Stack Developer",
+            title: "Full Stack Developer & SEO Specialist",
             summary: "Passionate full stack developer with extensive experience in modern web technologies. Specialized in creating interactive and high-performance applications with React, Next.js and Astro. Strong focus on user experience and clean, maintainable code.",
             email: "jaimevillalcon@hotmail.com",
             phone: "+34 692747052",
@@ -123,16 +123,17 @@ const cvData = {
                 ]
             },
             {
-                position: "Full-Stack Developer",
+                position: "Full-Stack Developer & SEO Specialist",
                 company: "Alquería Villacarmen",
                 location: "Valencia, Spain",
-                period: "2022",
-                description: "Content management and social media presence for this local business, improving their online visibility and customer acquisition. Implementation of online booking system and digital menu.",
+                period: "2022 - Present",
+                description: "Web development, technical SEO and content strategy for Alquería Villa Carmen, the restaurant and event venue now running on the new Preact + Go platform. Ongoing optimisation of crawlability, structured data and key landing pages.",
                 achievements: [
-                    "Increased online visibility by 40%",
-                    "Development and implementation of online booking system",
-                    "Creation of digital menu with dynamic dish management",
-                    "Custom administration panel for booking management"
+                    "2,453 organic clicks, 26.4M impressions and 9.3% CTR in Google Search Console (3-month window)",
+                    "414 pages indexed, 55 valid breadcrumbs, 54 HTTPS pages and 8 product snippets",
+                    "Top local queries: 'villa carmen catarroja' (346 clicks) and 'alqueria villa carmen' (334 clicks)",
+                    "Online booking system, dynamic menu management and custom administration panel",
+                    "AI-generated food photography and visual content with MenuStudio AI for menus and campaigns"
                 ]
             }
         ],
@@ -154,6 +155,9 @@ const cvData = {
         skills: {
             technical: [
                 { name: "React", level: 90 },
+                { name: "SEO", level: 92 },
+                { name: "Google Search Console", level: 90 },
+                { name: "AI Image Generation", level: 85 },
                 { name: "JavaScript", level: 95 },
                 { name: "TypeScript", level: 80 },
                 { name: "Next.js", level: 85 },
@@ -276,7 +280,7 @@ const cvData = {
     es: {
         personal: {
             name: "Jaime Digital Studio",
-            title: "Desarrollador Full Stack",
+            title: "Desarrollador Full Stack & Especialista SEO",
             summary: "Desarrollador full stack apasionado con amplia experiencia en tecnologías web modernas. Especializado en la creación de aplicaciones interactivas y de alto rendimiento con React, Next.js y Astro. Fuerte enfoque en la experiencia del usuario y código limpio y mantenible.",
             email: "jaimevillalcon@hotmail.com",
             phone: "+34 692747052",
@@ -382,16 +386,17 @@ const cvData = {
                 ]
             },
             {
-                position: "Desarrollador Full-Stack",
+                position: "Desarrollador Full-Stack & Especialista SEO",
                 company: "Alquería Villacarmen",
                 location: "Valencia, España",
-                period: "2022",
-                description: "Gestión de contenido y presencia en redes sociales para este negocio local, mejorando su visibilidad online y captación de clientes. Implementación de sistema de reservas online y carta digital.",
+                period: "2022 - Actualidad",
+                description: "Desarrollo web, SEO técnico y estrategia de contenido para Alquería Villa Carmen, el restaurante y salón de eventos que hoy funciona sobre la nueva plataforma Preact + Go. Optimización continua de rastreo, datos estructurados y páginas clave.",
                 achievements: [
-                    "Aumenté la visibilidad online en un 40%",
-                    "Desarrollo e implementación de sistema de reservas online",
-                    "Creación de carta digital con gestión dinámica de platos",
-                    "Panel de administración personalizado para gestión de reservas"
+                    "2.453 clics orgánicos, 26,4 M de impresiones y 9,3 % de CTR en Google Search Console (3 meses)",
+                    "414 páginas indexadas, 55 rutas de exploración válidas, 54 páginas HTTPS y 8 fragmentos de productos",
+                    "Consultas locales destacadas: «villa carmen catarroja» (346 clics) y «alquería villa carmen» (334 clics)",
+                    "Sistema de reservas online, carta digital dinámica y panel de administración personalizado",
+                    "Fotografía gastronómica y contenido visual generado con IA (MenuStudio AI) para cartas y campañas"
                 ]
             }
         ],
@@ -413,6 +418,9 @@ const cvData = {
         skills: {
             technical: [
                 { name: "React", level: 90 },
+                { name: "SEO", level: 92 },
+                { name: "Google Search Console", level: 90 },
+                { name: "AI Image Generation", level: 85 },
                 { name: "JavaScript", level: 95 },
                 { name: "TypeScript", level: 80 },
                 { name: "Next.js", level: 85 },
@@ -535,7 +543,7 @@ const cvData = {
     de: {
         personal: {
             name: "Jaime Digital Studio",
-            title: "Full Stack Entwickler",
+            title: "Full-Stack-Entwickler & SEO-Spezialist",
             summary: "Leidenschaftlicher Full-Stack-Entwickler mit umfangreicher Erfahrung in modernen Webtechnologien. Spezialisiert auf die Entwicklung interaktiver und leistungsstarker Anwendungen mit React, Next.js und Astro. Starker Fokus auf Benutzererfahrung und sauberen, wartbaren Code.",
             email: "jaimevillalcon@hotmail.com",
             phone: "+34 692747052",
@@ -641,16 +649,17 @@ const cvData = {
                 ]
             },
             {
-                position: "Full-Stack Entwickler",
+                position: "Full-Stack-Entwickler & SEO-Spezialist",
                 company: "Alquería Villacarmen",
                 location: "Valencia, Spanien",
-                period: "2022",
-                description: "Content-Management und Social-Media-Präsenz für dieses lokale Unternehmen, Verbesserung der Online-Sichtbarkeit und Kundenakquise. Implementierung eines Online-Buchungssystems und digitaler Speisekarte.",
+                period: "2022 - Heute",
+                description: "Webentwicklung, technisches SEO und Content-Strategie für Alquería Villa Carmen, das Restaurant und Eventlocation heute auf der neuen Preact-+-Go-Plattform. Laufende Optimierung von Crawlability, strukturierten Daten und wichtigen Landingpages.",
                 achievements: [
-                    "Online-Sichtbarkeit um 40% erhöht",
-                    "Entwicklung und Implementierung eines Online-Buchungssystems",
-                    "Erstellung einer digitalen Speisekarte mit dynamischem Gerichtmanagement",
-                    "Benutzerdefiniertes Administrationspanel für Buchungsverwaltung"
+                    "2.453 organische Klicks, 26,4 Mio. Impressionen und 9,3 % CTR in der Google Search Console (3 Monate)",
+                    "414 indexierte Seiten, 55 gültige Breadcrumbs, 54 HTTPS-Seiten und 8 Produkt-Snippets",
+                    "Top-lokale Suchanfragen: „villa carmen catarroja“ (346 Klicks) und „alqueria villa carmen“ (334 Klicks)",
+                    "Online-Buchungssystem, dynamische Speisekarte und benutzerdefiniertes Administrationspanel",
+                    "KI-generierte Food-Fotografie und visuelle Inhalte mit MenuStudio AI für Speisekarten und Kampagnen"
                 ]
             }
         ],
@@ -671,6 +680,9 @@ const cvData = {
         skills: {
             technical: [
                 { name: "React", level: 95 },
+                { name: "SEO", level: 92 },
+                { name: "Google Search Console", level: 90 },
+                { name: "AI Image Generation", level: 85 },
                 { name: "JavaScript", level: 90 },
                 { name: "TypeScript", level: 85 },
                 { name: "Next.js", level: 90 },

@@ -273,6 +273,9 @@ function NavBar() {
               <a href="/#about" className="text-primary hover:bg-gray-800 flex items-center px-3 py-3 rounded-md text-base font-medium transition-colors" onClick={() => setIsMenuOpen(false)}>
                 <span>{t('navigation.sobre_mi')}</span>
               </a>
+              <a href="/#seo" className="text-primary hover:bg-gray-800 flex items-center px-3 py-3 rounded-md text-base font-medium transition-colors" onClick={() => setIsMenuOpen(false)}>
+                <span>{t('navigation.seo')}</span>
+              </a>
               <a href="/#contact" className="text-primary hover:bg-gray-800 flex items-center px-3 py-3 rounded-md text-base font-medium transition-colors" onClick={() => setIsMenuOpen(false)}>
                 <span>{t('navigation.contacto')}</span>
               </a>

@@ -5,12 +5,13 @@
     "sobre_mi": "Über mich",
     "contacto": "Kontakt",
     "descargar_cv": "Lebenslauf herunterladen",
-    "idioma_language": "Sprache / Language"
+    "idioma_language": "Sprache / Language",
+    "seo": "SEO"
   },
   "hero": {
     "greeting": "Hallo! 👋 Ich bin",
     "name": "Jaime Villanueva",
-    "title": "Full Stack Web-Entwickler & Mobile-App-Entwickler",
+    "title": "Full-Stack-Webentwickler · Technisches SEO & KI-Inhalte",
     "description": "Spezialisiert auf die Erstellung moderner und skalierbarer Web-Erfahrungen und mobiler Anwendungen mit den neuesten Technologien",
     "cta_projects": "Projekte ansehen",
     "cta_contact": "Kontakt"
@@ -18,7 +19,7 @@
   "about": {
     "title": "Lerne mich kennen!",
     "description_p1": "Ich bin Jaime Villanueva, ein FullStack-Entwickler, der sich auf Web- und Mobile-Design und -Entwicklung spezialisiert hat. Mein Ansatz kombiniert solide Frontend-Erfahrung zur Erstellung attraktiver Benutzeroberflächen mit Backend-Fähigkeiten zum Aufbau funktionaler und dynamischer Lösungen.",
-    "description_p2": "Ich entwickle plattformübergreifende mobile Anwendungen mit React Native für iOS und Android unter Verwendung eines Offline-First-Ansatzes mit Backend-Synchronisierung und dualer Datenbankarchitektur (Server und lokale SQLite). Ich biete komplette Lösungen, die dynamische Menüs, Verwaltungssysteme, ERPs, Kundenbereiche, E-Commerce und Zahlungsgateways umfassen. Ich verwalte auch Inhalte für soziale Medien und verbessere die Online-Sichtbarkeit von Unternehmen.",
+    "description_p2": "Ich entwickle plattformübergreifende mobile Anwendungen mit React Native für iOS und Android unter Verwendung eines Offline-First-Ansatzes mit Backend-Synchronisierung und dualer Datenbankarchitektur (Server und lokale SQLite). Ich biete komplette Lösungen, die dynamische Menüs, Verwaltungssysteme, ERPs, Kundenbereiche, E-Commerce und Zahlungsgateways umfassen. Ich verwalte auch Inhalte für soziale Medien und verbessere die Online-Sichtbarkeit von Unternehmen. Außerdem entwerfe und implementiere ich technische SEO- und Content-Strategien und erstelle KI-Bilder, um Kampagnen und digitale Präsenz zu vervollständigen.",
     "description_p3": "Mein Ziel ist es, Ideen in erfolgreiche digitale Produkte sowohl für Web als auch für mobile Geräte zu verwandeln. Erkunden Sie meine Projekte und kontaktieren Sie mich, um Ihre Vision auf die nächste Stufe zu heben.",
     "technologies_title": "Sprachen und Frameworks",
     "experience_years": "Jahre Erfahrung",
@@ -656,11 +657,12 @@
       "visit_project": "Projekt besuchen",
       "visit_institution": "Institution besuchen",
       "visit_company": "Unternehmen besuchen"
-    }
+    },
+    "seo_ai": "SEO & KI"
   },
   "cv": {
     "title": "Lebenslauf",
-    "summary": "Erfahrener Full-Stack-Softwareentwickler mit Spezialisierung auf plattformübergreifende Anwendungsentwicklung, mobile App-Architektur und skalierbare Backend-Lösungen. Versiert in der Entwicklung robuster Microservice-Architekturen, Implementierung von DevOps-Praktiken und Verwaltung von Serverkonfigurationen mit Technologien wie Nginx. Fundierte Expertise in modernen Frameworks, Cloud-Deployment-Strategien und der Bereitstellung leistungsstarker Anwendungen für Web- und Mobile-Plattformen. Leidenschaftlich für die Erstellung effizienten, wartbaren Codes und die Optimierung der Systemleistung durch innovative technische Lösungen.",
+    "summary": "Full-Stack-Entwickler mit Spezialisierung auf Web- und Mobile-Anwendungen, technisches SEO und KI-gestützte Inhalte. Ich entwerfe und veröffentliche schnelle, skalierbare Websites mit messbaren Ergebnissen: Auf alqueriavillacarmen.com habe ich 2.453 organische Klicks, 26,4 Millionen Impressionen, 9,3 % CTR und 414 indexierte Seiten bei Google erreicht. Ich kombiniere Entwicklung mit React, Astro, Go und PHP mit SEO-Audits, strukturierten Daten, Google Search Console und KI-Bildgenerierung (MenuStudio AI).",
     "sections": {
       "personal": "Persönliche Informationen",
       "experience": "Berufserfahrung",
@@ -708,5 +710,69 @@
       "pdf_error": "Beim Generieren des PDFs ist ein Fehler aufgetreten. Bitte versuchen Sie es erneut.",
       "select_language": "Sprache auswählen"
     }
+  },
+  "seo": {
+    "badge": "Technisches SEO & KI-Inhalte",
+    "title": "Messbare Rankings statt Versprechen",
+    "description": "Ich entwerfe und implementiere technische SEO- und Content-Strategien für echte organische Sichtbarkeit. Auf alqueriavillacarmen.com habe ich 414 indexierte Seiten und 2.453 organische Klicks in der Google Search Console erreicht – mit 26,4 Millionen Impressionen und 9,3 % CTR. Zusätzlich erstelle ich Bilder und Creatives mit KI, um jede Kampagne abzurunden.",
+    "metrics": {
+      "clicks_value": "2.453",
+      "clicks_label": "organische Klicks",
+      "impressions_value": "26,4 Mio.",
+      "impressions_label": "Impressionen (3 Monate)",
+      "ctr_value": "9,3 %",
+      "ctr_label": "durchschnittliche CTR bei Google",
+      "pages_value": "414",
+      "pages_label": "indexierte Seiten"
+    },
+    "capabilities_title": "Was ich für Ihr Projekt mitbringe",
+    "capabilities": {
+      "technical_title": "Technisches SEO",
+      "technical_description": "Crawl- und Indexierungs-Audits, Core Web Vitals, HTTPS, Canonicals, Sitemaps und saubere Web-Architektur.",
+      "content_title": "Content & Keywords",
+      "content_description": "Suchintention-Recherche, Gerichte- und Leistungsseiten, dynamische Menüs und wirklich hilfreiche Inhalte, die ranken.",
+      "structured_title": "Strukturierte Daten",
+      "structured_description": "Breadcrumbs, Produkt-Snippets, Händlerprofile und JSON-LD-Markup, validiert in der Search Console.",
+      "analytics_title": "Messung & kontinuierliche Verbesserung",
+      "analytics_description": "Auswertung mit Google Search Console: Suchanfragen, CTR und Seiten, um Verbesserungen mit echter Wirkung zu priorisieren.",
+      "ai_title": "KI-Bilder",
+      "ai_description": "Ich generiere Food-Fotografie und visuelle Creatives mit MenuStudio AI für Landingpages, Social Media und Produkteinträge."
+    },
+    "proof_title": "Echter Nachweis: alqueriavillacarmen.com",
+    "proof_description": "Echte Google-Search-Console-Screenshots der Website Alquería Villa Carmen: organische Leistung, Top-Suchanfragen, Indexierung und strukturierte Daten.",
+    "gallery": {
+      "overview": {
+        "title": "Leistung & Indexierung",
+        "alt": "Google Search Console Übersicht für alqueriavillacarmen.com mit 2.453 Klicks und 414 indexierten Seiten",
+        "caption": "Übersicht: 2.453 Klicks in der Websuche und 414 indexierte Seiten."
+      },
+      "performance": {
+        "title": "Leistung über 3 Monate",
+        "alt": "Google Search Console Leistungsbericht mit 2,45 Tsd. Klicks, 26,4 Tsd. Impressionen, 9,3 % CTR und durchschnittlicher Position 9,1",
+        "caption": "2,45 Tsd. Klicks, 26,4 Tsd. Impressionen, 9,3 % CTR und durchschnittliche Position 9,1 über 3 Monate."
+      },
+      "queries": {
+        "title": "Top-Suchanfragen",
+        "alt": "Google Search Console Tabelle der Top-Suchanfragen mit villa carmen catarroja und alquería villa carmen",
+        "caption": "Top-Anfragen nach Klicks: „villa carmen catarroja“ (346), „alquería villa carmen“ (334) und lokale Varianten."
+      },
+      "pages": {
+        "title": "Seitenindexierung",
+        "alt": "Google Search Console Seitenindexierung mit 414 indexierten Seiten und 130 nicht indexierten",
+        "caption": "414 indexierte Seiten und stabile Crawl-Entwicklung nach der Optimierung."
+      },
+      "enhancements": {
+        "title": "Verbesserungen & strukturierte Daten",
+        "alt": "Google Search Console Verbesserungen mit 55 gültigen Breadcrumbs, 54 HTTPS-Seiten und 8 Produkt-Snippets",
+        "caption": "55 gültige Breadcrumbs, 54 HTTPS-Seiten, 8 Produkt-Snippets und 8 Händlerprofile."
+      }
+    },
+    "ai_badge": "KI-Bildgenerierung",
+    "ai_alt": "Galerie mit KI-generierter Food-Fotografie in MenuStudio AI",
+    "ai_title": "Bilder & Creatives mit KI",
+    "ai_description": "Neben SEO generiere ich Produktfotografie und visuelle Creatives mit KI über MenuStudio AI: fertige Inhalte für Landingpages, Unternehmensprofile und Social Media.",
+    "ai_cta": "MenuStudio AI ansehen",
+    "view_larger": "Screenshot vergrößern",
+    "close": "Schließen"
   }
 }
