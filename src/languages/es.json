@@ -5,12 +5,13 @@
     "sobre_mi": "Sobre Mi",
     "contacto": "Contacto",
     "descargar_cv": "Descargar CV",
-    "idioma_language": "Idioma / Language"
+    "idioma_language": "Idioma / Language",
+    "seo": "SEO"
   },
   "hero": {
     "greeting": "¡Hola! 👋 Soy",
     "name": "Jaime Villanueva",
-    "title": "Desarrollador Web Full Stack & Desarrollador de Apps Móviles",
+    "title": "Desarrollador Web Full Stack · SEO Técnico & Contenido con IA",
     "description": "Especializado en crear experiencias web y aplicaciones móviles modernas y escalables utilizando las últimas tecnologías",
     "cta_projects": "Ver Proyectos",
     "cta_contact": "Contactar"
@@ -18,7 +19,7 @@
   "about": {
     "title": "¡Conóceme!",
     "description_p1": "Soy Jaime Villanueva, desarrollador FullStack especializado en diseño y desarrollo web y móvil. Mi enfoque combina una sólida experiencia en front-end para crear interfaces atractivas, con habilidades de back-end para construir soluciones funcionales y dinámicas.",
-    "description_p2": "Desarrollo aplicaciones móviles multiplataforma con React Native para iOS y Android, utilizando una arquitectura offline-first con sincronización de backend y doble base de datos (servidor y SQLite local). Ofrezco soluciones completas que incluyen menús dinámicos, sistemas de gestión, ERPs, áreas de clientes, e-commerce y pasarelas de pago. También gestiono contenido para redes sociales, mejorando la visibilidad online de las empresas.",
+    "description_p2": "Desarrollo aplicaciones móviles multiplataforma con React Native para iOS y Android, utilizando una arquitectura offline-first con sincronización de backend y doble base de datos (servidor y SQLite local). Ofrezco soluciones completas que incluyen menús dinámicos, sistemas de gestión, ERPs, áreas de clientes, e-commerce y pasarelas de pago. También gestiono contenido para redes sociales, mejorando la visibilidad online de las empresas. También diseño e implemento estrategias de SEO técnico y de contenido, y genero imágenes con IA para completar campañas y presencia digital.",
     "description_p3": "Mi objetivo es transformar ideas en productos digitales exitosos tanto para web como para dispositivos móviles. Explora mis proyectos y contáctame para llevar tu visión al siguiente nivel.",
     "technologies_title": "Lenguajes y Frameworks",
     "experience_years": "años de experiencia",
@@ -656,11 +657,12 @@
       "visit_project": "Visitar proyecto",
       "visit_institution": "Visitar institución",
       "visit_company": "Visitar empresa"
-    }
+    },
+    "seo_ai": "SEO & IA"
   },
   "cv": {
     "title": "CV",
-    "summary": "Ingeniero de Software Full-Stack experimentado especializado en desarrollo de aplicaciones multiplataforma, arquitectura de aplicaciones móviles y soluciones backend escalables. Competente en el desarrollo de arquitecturas de microservicios robustas, implementación de prácticas DevOps y gestión de configuraciones de servidores con tecnologías como Nginx. Sólida experiencia en frameworks modernos, estrategias de despliegue en la nube y entrega de aplicaciones de alto rendimiento en plataformas web y móviles. Apasionado por crear código eficiente y mantenible, optimizando el rendimiento del sistema a través de soluciones técnicas innovadoras.",
+    "summary": "Desarrollador Full-Stack especializado en aplicaciones web y móviles, SEO técnico y contenido con IA. Diseño y despliego sitios rápidos, escalables y orientados a resultados medibles: en alqueriavillacarmen.com he conseguido 2.453 clics orgánicos, 26,4 millones de impresiones, 9,3 % de CTR y 414 páginas indexadas en Google. Combino desarrollo con React, Astro, Go y PHP con auditoría SEO, datos estructurados, Google Search Console y generación de imágenes con IA (MenuStudio AI).",
     "sections": {
       "personal": "Información Personal",
       "experience": "Experiencia Profesional",
@@ -708,5 +710,69 @@
       "pdf_error": "Hubo un error al generar el PDF. Por favor, inténtelo de nuevo.",
       "select_language": "Seleccionar idioma"
     }
+  },
+  "seo": {
+    "badge": "SEO técnico & contenido con IA",
+    "title": "Posicionamiento medible, no promesas",
+    "description": "Diseño e implemento estrategias de SEO técnico y de contenido que consiguen visibilidad orgánica real. En alqueriavillacarmen.com he llevado el sitio a 414 páginas indexadas y 2.453 clics orgánicos en Google Search Console, con 26,4 millones de impresiones y un 9,3 % de CTR. También genero imágenes y creatividades con IA para completar cada campaña.",
+    "metrics": {
+      "clicks_value": "2.453",
+      "clicks_label": "clics orgánicos",
+      "impressions_value": "26,4 M",
+      "impressions_label": "impresiones (3 meses)",
+      "ctr_value": "9,3 %",
+      "ctr_label": "CTR medio en Google",
+      "pages_value": "414",
+      "pages_label": "páginas indexadas"
+    },
+    "capabilities_title": "Qué aporto a tu proyecto",
+    "capabilities": {
+      "technical_title": "SEO técnico",
+      "technical_description": "Auditoría de rastreo e indexación, Core Web Vitals, HTTPS, canonicals, sitemaps y arquitectura web limpia.",
+      "content_title": "Contenido y keywords",
+      "content_description": "Investigación de intención de búsqueda, páginas de platos y servicios, menús dinámicos y contenido útil que posiciona.",
+      "structured_title": "Datos estructurados",
+      "structured_description": "Implementación de breadcrumbs, product snippets, fichas de comercio y marcado JSON-LD validado en Search Console.",
+      "analytics_title": "Medición y mejora continua",
+      "analytics_description": "Seguimiento con Google Search Console, análisis de consultas, CTR y páginas para priorizar mejoras con impacto real.",
+      "ai_title": "Imágenes con IA",
+      "ai_description": "Genero fotografía gastronómica y creatividades visuales con MenuStudio AI para landings, redes sociales y fichas de producto."
+    },
+    "proof_title": "Prueba real: alqueriavillacarmen.com",
+    "proof_description": "Capturas reales de Google Search Console del sitio de Alquería Villa Carmen: rendimiento orgánico, consultas principales, indexación y datos estructurados.",
+    "gallery": {
+      "overview": {
+        "title": "Rendimiento e indexación",
+        "alt": "Panel de descripción general de Google Search Console de alqueriavillacarmen.com con 2.453 clics y 414 páginas indexadas",
+        "caption": "Descripción general: 2.453 clics en la búsqueda web y 414 páginas indexadas."
+      },
+      "performance": {
+        "title": "Rendimiento en 3 meses",
+        "alt": "Informe de rendimiento de Google Search Console con 2,45 mil clics, 26,4 mil impresiones, 9,3 % de CTR y posición media 9,1",
+        "caption": "2,45 mil clics, 26,4 mil impresiones, 9,3 % de CTR y posición media 9,1 en 3 meses."
+      },
+      "queries": {
+        "title": "Consultas principales",
+        "alt": "Tabla de consultas principales de Google Search Console con búsquedas como villa carmen catarroja y alquería villa carmen",
+        "caption": "Consultas con más clics: «villa carmen catarroja» (346), «alquería villa carmen» (334) y variantes locales."
+      },
+      "pages": {
+        "title": "Indexación de páginas",
+        "alt": "Informe de indexación de Google Search Console con 414 páginas indexadas y 130 no indexadas",
+        "caption": "414 páginas indexadas y una evolución estable del rastreo tras la optimización."
+      },
+      "enhancements": {
+        "title": "Mejoras y datos estructurados",
+        "alt": "Panel de mejoras de Google Search Console con 55 rutas de exploración válidas, 54 HTTPS y 8 fragmentos de productos",
+        "caption": "55 rutas de exploración válidas, 54 páginas HTTPS, 8 fragmentos de productos y 8 fichas de comerciantes."
+      }
+    },
+    "ai_badge": "Generación de imágenes con IA",
+    "ai_alt": "Galería de imágenes gastronómicas generadas con inteligencia artificial en MenuStudio AI",
+    "ai_title": "Imágenes y creatividades con IA",
+    "ai_description": "Además del SEO, genero fotografía de producto y creatividades visuales con IA usando MenuStudio AI: contenido listo para landings, fichas de negocio y redes sociales.",
+    "ai_cta": "Ver MenuStudio AI",
+    "view_larger": "Ampliar captura",
+    "close": "Cerrar"
   }
 }

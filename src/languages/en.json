@@ -5,12 +5,13 @@
     "sobre_mi": "About Me",
     "contacto": "Contact",
     "descargar_cv": "Download CV",
-    "idioma_language": "Language / Idioma"
+    "idioma_language": "Language / Idioma",
+    "seo": "SEO"
   },
   "hero": {
     "greeting": "Hello! 👋 I'm",
     "name": "Jaime Villanueva",
-    "title": "Full Stack Web Developer & Mobile App Developer",
+    "title": "Full Stack Web Developer · Technical SEO & AI Content",
     "description": "Specialized in creating modern and scalable web experiences and mobile applications using the latest technologies",
     "cta_projects": "View Projects",
     "cta_contact": "Contact"
@@ -18,7 +19,7 @@
   "about": {
     "title": "Get to know me!",
     "description_p1": "I'm Jaime Villanueva, a FullStack developer specialized in web and mobile design and development. My approach combines solid front-end experience to create attractive interfaces, with back-end skills to build functional and dynamic solutions.",
-    "description_p2": "I develop cross-platform mobile applications with React Native for iOS and Android, using an offline-first approach with backend synchronization and dual database architecture (server and local SQLite). I offer complete solutions that include dynamic menus, management systems, ERPs, client areas, e-commerce and payment gateways. I also manage content for social media, improving companies' online visibility.",
+    "description_p2": "I develop cross-platform mobile applications with React Native for iOS and Android, using an offline-first approach with backend synchronization and dual database architecture (server and local SQLite). I offer complete solutions that include dynamic menus, management systems, ERPs, client areas, e-commerce and payment gateways. I also manage content for social media, improving companies' online visibility. I also design and implement technical SEO and content strategies, and generate AI images to complete campaigns and digital presence.",
     "description_p3": "My goal is to transform ideas into successful digital products for both web and mobile devices. Explore my projects and contact me to take your vision to the next level.",
     "technologies_title": "Languages and Frameworks",
     "experience_years": "years of experience",
@@ -656,11 +657,12 @@
       "visit_project": "Visit project",
       "visit_institution": "Visit institution",
       "visit_company": "Visit company"
-    }
+    },
+    "seo_ai": "SEO & AI"
   },
   "cv": {
     "title": "CV",
-    "summary": "Experienced Full-Stack Software Engineer specializing in cross-platform application development, mobile app architecture, and scalable backend solutions. Proficient in developing robust microservice architectures, implementing DevOps practices, and managing server configurations with technologies like Nginx. Strong expertise in modern frameworks, cloud deployment strategies, and delivering high-performance applications across web and mobile platforms. Passionate about creating efficient, maintainable code and optimizing system performance through innovative technical solutions.",
+    "summary": "Full-Stack Developer specialized in web and mobile applications, technical SEO and AI-powered content. I design and ship fast, scalable websites focused on measurable results: at alqueriavillacarmen.com I achieved 2,453 organic clicks, 26.4 million impressions, a 9.3% CTR and 414 indexed pages on Google. I combine development with React, Astro, Go and PHP with SEO audits, structured data, Google Search Console and AI image generation (MenuStudio AI).",
     "sections": {
       "personal": "Personal Information",
       "experience": "Professional Experience",
@@ -708,5 +710,69 @@
       "pdf_error": "There was an error generating the PDF. Please try again.",
       "select_language": "Select language"
     }
+  },
+  "seo": {
+    "badge": "Technical SEO & AI content",
+    "title": "Measurable rankings, not promises",
+    "description": "I design and implement technical SEO and content strategies that deliver real organic visibility. On alqueriavillacarmen.com I took the site to 414 indexed pages and 2,453 organic clicks in Google Search Console, with 26.4 million impressions and a 9.3% CTR. I also generate images and creatives with AI to complete every campaign.",
+    "metrics": {
+      "clicks_value": "2,453",
+      "clicks_label": "organic clicks",
+      "impressions_value": "26.4 M",
+      "impressions_label": "impressions (3 months)",
+      "ctr_value": "9.3 %",
+      "ctr_label": "average CTR on Google",
+      "pages_value": "414",
+      "pages_label": "indexed pages"
+    },
+    "capabilities_title": "What I bring to your project",
+    "capabilities": {
+      "technical_title": "Technical SEO",
+      "technical_description": "Crawl and indexing audits, Core Web Vitals, HTTPS, canonicals, sitemaps and clean web architecture.",
+      "content_title": "Content & keywords",
+      "content_description": "Search intent research, dish and service pages, dynamic menus and genuinely useful content that ranks.",
+      "structured_title": "Structured data",
+      "structured_description": "Breadcrumbs, product snippets, merchant listings and JSON-LD markup validated in Search Console.",
+      "analytics_title": "Measurement & continuous improvement",
+      "analytics_description": "Google Search Console tracking, query, CTR and page analysis to prioritise improvements with real impact.",
+      "ai_title": "AI images",
+      "ai_description": "I generate food photography and visual creatives with MenuStudio AI for landing pages, social media and product listings."
+    },
+    "proof_title": "Real proof: alqueriavillacarmen.com",
+    "proof_description": "Real Google Search Console screenshots for the Alquería Villa Carmen website: organic performance, top queries, indexing and structured data.",
+    "gallery": {
+      "overview": {
+        "title": "Performance & indexing",
+        "alt": "Google Search Console overview for alqueriavillacarmen.com showing 2,453 clicks and 414 indexed pages",
+        "caption": "Overview: 2,453 web search clicks and 414 indexed pages."
+      },
+      "performance": {
+        "title": "3-month performance",
+        "alt": "Google Search Console performance report with 2.45k clicks, 26.4k impressions, 9.3% CTR and average position 9.1",
+        "caption": "2.45k clicks, 26.4k impressions, 9.3% CTR and average position 9.1 over 3 months."
+      },
+      "queries": {
+        "title": "Top queries",
+        "alt": "Google Search Console top queries table including villa carmen catarroja and alquería villa carmen",
+        "caption": "Top queries by clicks: 'villa carmen catarroja' (346), 'alquería villa carmen' (334) and local variants."
+      },
+      "pages": {
+        "title": "Page indexing",
+        "alt": "Google Search Console page indexing report with 414 indexed pages and 130 not indexed",
+        "caption": "414 indexed pages and steady crawl growth after optimisation."
+      },
+      "enhancements": {
+        "title": "Enhancements & structured data",
+        "alt": "Google Search Console enhancements panel with 55 valid breadcrumbs, 54 HTTPS pages and 8 product snippets",
+        "caption": "55 valid breadcrumbs, 54 HTTPS pages, 8 product snippets and 8 merchant listings."
+      }
+    },
+    "ai_badge": "AI image generation",
+    "ai_alt": "Gallery of AI-generated food photography in MenuStudio AI",
+    "ai_title": "Images & creatives with AI",
+    "ai_description": "Beyond SEO, I generate product photography and visual creatives with AI using MenuStudio AI: ready-to-publish content for landing pages, business listings and social media.",
+    "ai_cta": "View MenuStudio AI",
+    "view_larger": "View larger screenshot",
+    "close": "Close"
   }
 }

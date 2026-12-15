@@ -1612,7 +1612,7 @@ const data = [
         name: "Nueva Alqueria Villa Carmen",
         slug: "new-villa-carmen",
         image: { src: NewVillaCarmenHomeHero },
-        description: "Nueva plataforma de Alqueria Villa Carmen desarrollada sobre Preact + Vite para el frontend publico, Go net/http para la API y React 19 + Vike SSR para el backoffice. Sustituye la web legacy PHP por una experiencia rapida y responsive con home visual, menus dinamicos, carta de vinos, reservas online, paginas legales y contacto. El backend Go sirve la SPA en produccion, expone endpoints JSON con MySQL, cache y timeouts, y se despliega en VPS con Nginx y Docker. El backoffice independiente permite gestionar operaciones internas con sesion por cookie.",
+        description: "Nueva plataforma de Alqueria Villa Carmen desarrollada sobre Preact + Vite para el frontend publico, Go net/http para la API y React 19 + Vike SSR para el backoffice. Sustituye la web legacy PHP por una experiencia rapida y responsive con home visual, menus dinamicos, carta de vinos, reservas online, paginas legales y contacto. El backend Go sirve la SPA en produccion, expone endpoints JSON con MySQL, cache y timeouts, y se despliega en VPS con Nginx y Docker. El backoffice independiente permite gestionar operaciones internas con sesion por cookie. Incluye SEO tecnico y de contenido: 414 paginas indexadas, 2.453 clics organicos, 26,4 M de impresiones y 9,3 % de CTR en Google Search Console, con datos estructurados y contenido visual generado con IA.",
         type: "Web Restaurante + Reservas + Backoffice",
         tech: ["Preact", "Vite", "TypeScript", "React 19", "Vike", "Jotai", "Go", "MySQL", "REST API", "Docker", "Nginx", "VPS", "Responsive Design", "SEO"],
         github: "https://github.com/jaivial/newvillacarmen",
@@ -1638,7 +1638,11 @@ const data = [
             { url: NewVillaCarmenMobileHome, alt: "Home adaptada a movil" },
             { url: NewVillaCarmenMobileMenu, alt: "Menu adaptado a movil" },
             { url: NewVillaCarmenMobileReservas, alt: "Reservas adaptadas a movil" },
-            { url: NewVillaCarmenBackofficeLogin, alt: "Login del backoffice" }
+            { url: NewVillaCarmenBackofficeLogin, alt: "Login del backoffice" },
+            { url: "/images/seo/gsc-overview.webp", alt: "Google Search Console: 2.453 clics organicos y 414 paginas indexadas de Alqueria Villa Carmen" },
+            { url: "/images/seo/gsc-performance.webp", alt: "Google Search Console: rendimiento de 3 meses con 2,45 mil clics, 26,4 mil impresiones y 9,3 % de CTR" },
+            { url: "/images/seo/gsc-queries.webp", alt: "Google Search Console: consultas principales de Alqueria Villa Carmen" },
+            { url: "/images/seo/gsc-pages.webp", alt: "Google Search Console: 414 paginas indexadas de Alqueria Villa Carmen" }
         ],
         videos: []
     },
